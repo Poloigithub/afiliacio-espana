@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>Evolución de la afiliación sindical frente al empleo asalariado</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<nav class="indice">
+  <a href="#ocde">1 Tasa OCDE</a><a href="#absolutos">2 Afiliados y asalariados</a><a href="#irpf">3 IRPF</a>
+  <a href="#sindicatos">4 Sindicato a sindicato</a><a href="#series">5 Series con calidad</a><a class="destacado" href="#lectura">Lectura</a>
+</nav>
+<main>
+<p class="cabecera">Afiliación sindical en España · Evolución</p>
+<h1>¿Sube la afiliación o solo sube el empleo?</h1>
+<p>Entre 2013 y 2026 España ha pasado de 14,1 a 19,4 millones de asalariados (EPA). Si un sindicato gana afiliados pero a menor ritmo que el empleo, su peso en el mundo del trabajo baja. Esta página separa las dos cosas: <b>números absolutos</b> y <b>tasa sobre asalariados</b>.</p>
+
+<section id="ocde">
+<h2><span class="num">1</span>La tasa de afiliación según la OCDE</h2>
+<p class="entradilla">Porcentaje de asalariados afiliados a un sindicato. España, media de la OCDE y vecinos.</p>
+<div class="grafico" id="g-ocde"></div>
+<p class="nota">Fuente: OCDE / AIAS-ICTWSS, "Trade union density" (consulta SDMX, diciembre de 2026). España: último dato 2023. El salto de 2020 es un efecto de la pandemia: cayeron los asalariados (el denominador), no subieron los afiliados.</p>
+</section>
+
+<section id="absolutos">
+<h2><span class="num">2</span>Afiliados y asalariados en números absolutos</h2>
+<p class="entradilla">Índice 2013 = 100. Asalariados (EPA, media anual), afiliados implícitos en la OCDE (tasa × asalariados) y declaraciones del IRPF con cuota sindical.</p>
+<div class="grafico" id="g-indice"></div>
+<div class="tabla-scroll"><table class="datos" id="t-nac"><thead><tr><th>Año</th><th>Asalariados EPA</th><th>Tasa OCDE</th><th>Afiliados implícitos OCDE</th><th>Declaraciones IRPF con cuota</th><th>IRPF / asalariados (régimen común)</th></tr></thead><tbody></tbody></table></div>
+<p class="nota">Afiliados implícitos = tasa OCDE × asalariados EPA. El IRPF no incluye País Vasco ni Navarra (haciendas forales) ni a quien no presenta declaración; la ratio se calcula sobre los asalariados de régimen común.</p>
+</section>
+
+<section id="irpf">
+<h2><span class="num">3</span>Dos termómetros: OCDE e IRPF</h2>
+<p class="entradilla">La OCDE dice que la tasa baja desde 2020. El IRPF dice que se mantiene. Las dos series, en porcentaje de asalariados.</p>
+<div class="grafico" id="g-dos"></div>
+<p>Entre 2013 y 2019 las dos bajan a la vez (del 16 % al 12 % la OCDE; del 14 % al 12 % el IRPF). Desde 2020 se separan: el IRPF sube al 13,2 % y se queda ahí, mientras la OCDE sigue bajando hasta el 12,5 %. La razón más probable es que la OCDE estima la afiliación con encuestas y cifras sindicales, mientras que el IRPF cuenta a quien de verdad paga y se desgrava. Con el IRPF en la mano, <b>la tasa de afiliación está estancada, no en caída libre</b>.</p>
+</section>
+
+<section id="sindicatos">
+<h2><span class="num">4</span>Sindicato a sindicato: ¿crece más que el empleo?</h2>
+<p class="entradilla">Variación de la afiliación frente a la de los asalariados del mismo territorio y los mismos años. La última columna es el cambio de la tasa: si es negativa, el sindicato pierde peso aunque gane afiliados.</p>
+<div class="grafico" id="g-crec"></div>
+<div class="tabla-scroll"><table class="datos ordenable" id="t-crec"><thead><tr><th class="izq">Cifra</th><th>Periodo</th><th>Afiliación</th><th>Asalariados</th><th>Tasa</th><th>Calidad (inicio · fin)</th></tr></thead><tbody></tbody></table></div>
+<p class="nota">Territorio de referencia: España para los estatales; País Vasco + Navarra para ELA y LAB; Galicia para la CIG; Cataluña para CCOO y CGT de Catalunya. Para SATSE se usa el total de asalariados porque la EPA no da la sanidad por separado en esta tabla. La cifra de UGT de 2020 es de nivel D: tómese con cautela.</p>
+</section>
+
+<section id="series">
+<h2><span class="num">5</span>Series de cada sindicato con la calidad de cada dato</h2>
+<p class="entradilla">Cada punto es una cifra publicada; el color es su nivel. Cuando hay varias el mismo año (por ejemplo, CCOO "al corriente" y "afiliados algún mes"), aparecen todas. La línea gris une la mejor cifra de cada año.</p>
+<div class="botones" id="b-series"></div>
+<div class="leyenda" id="ley-niv"></div>
+<div class="grafico" id="g-serie"></div>
+<div class="tabla-scroll"><table class="datos" id="t-serie"><thead><tr><th>Año</th><th>Cifra</th><th class="izq">Qué es</th><th class="izq">Fuente</th><th>Nivel</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section id="lectura">
+<h2>Lectura</h2>
+<ul class="conclusiones">
+  <li><b>Más afiliados, menos tasa.</b> Las declaraciones con cuota sindical suben un 23 % entre 2013 y 2024, pero los asalariados un 31 %: la tasa baja un 6 %. Según la OCDE, el número de afiliados en activo está casi plano desde 2013 (2,27 M → 2,25 M).</li>
+  <li><b>Desde 2020, estabilidad.</b> El IRPF muestra una tasa estable en torno al 13,2 % de los asalariados de régimen común desde 2020. La caída que da la OCDE no aparece en los datos fiscales.</li>
+  <li><b>Los grandes pierden peso.</b> CCOO baja un 1,5 % entre 2021 y 2025 y UGT apenas sube: con el empleo creciendo un 14 %, su tasa cae más de un 12 %.</li>
+  <li><b>Quién gana peso.</b> CSIF (+30 % desde 2017, ligado al empleo público), CIG (+32 % desde 2016), LAB (ligeramente) y CGT en Catalunya (+83 % desde 2014, el crecimiento más fuerte con datos fiables).</li>
+</ul>
+</section>
+<footer>Datos: OCDE/AIAS-ICTWSS, INE (EPA, tabla 65325), AEAT (estadística de declarantes del IRPF), sindicatos y prensa. Elaboración propia.</footer>
+</main>
+<script src="datos.js"></script>
+<script src="comun.js"></script>
+<script src="graficos.js"></script>
+<script>
+(function () {
+  const n = C.n, SN = D.serie_nacional;
+  // 1. OCDE
+  const I = D.internacional, orden = ["España", "Media OCDE", "Francia", "Alemania", "Italia", "Portugal"];
+  G.registrar(() => G.lineas("g-ocde", orden.filter((k) => I[k]).map((k, i) => ({ nombre: k, puntos: I[k].filter((p) => p[0] >= 2000) })),
+    { fmt: (v) => n(v, 0) + " %", fmtTip: (v) => n(v, 1) + " %", fmtFinal: (v) => n(v, 1), ymin: 0 }));
+
+  // 2. índice
+  const base = SN.find((r) => r.anio === 2013);
+  const idx = (k) => SN.filter((r) => r[k] != null && r.anio >= 2013).map((r) => [r.anio, r[k] / base[k] * 100]);
+  G.registrar(() => G.lineas("g-indice", [
+    { nombre: "Asalariados (EPA)", puntos: idx("asalariados") },
+    { nombre: "Declaraciones IRPF con cuota", puntos: idx("irpf") },
+    { nombre: "Afiliados implícitos OCDE", puntos: idx("miembros_ocde") }],
+    { ymin: 80, ymax: 145, fmt: (v) => n(v, 0), fmtTip: (v) => n(v, 1) }));
+  document.querySelector("#t-nac tbody").innerHTML = SN.filter((r) => r.anio >= 2010).map((r) => `<tr><td>${r.anio}</td><td>${C.mill(r.asalariados)}</td><td>${r.tud ? C.pct(r.tud) : "—"}</td><td>${r.miembros_ocde ? C.mill(r.miembros_ocde) : "—"}</td><td>${r.irpf ? n(r.irpf) : "—"}</td><td>${r.irpf_sobre_asal_rc ? C.pct(r.irpf_sobre_asal_rc * 100) : "—"}</td></tr>`).join("");
+
+  // 3. dos termómetros
+  G.registrar(() => G.lineas("g-dos", [
+    { nombre: "OCDE", puntos: SN.filter((r) => r.tud && r.anio >= 2010).map((r) => [r.anio, r.tud]) },
+    { nombre: "IRPF / asalariados", puntos: SN.filter((r) => r.irpf_sobre_asal_rc).map((r) => [r.anio, r.irpf_sobre_asal_rc * 100]) }],
+    { ymin: 10, ymax: 18, fmt: (v) => n(v, 0) + " %", fmtTip: (v) => n(v, 1) + " %", fmtFinal: (v) => n(v, 1) }));
+
+  // 4. crecimiento
+  const cr = D.crecimiento.filter((c) => !c.etq.startsWith("Declaraciones IRPF con cuota") || c.desde === 2013);
+  G.registrar(() => G.pares("g-crec", cr.map((c) => ({ etq: c.etq.replace(" (suma de prensa)", ""), a: c.var_asalariados, b: c.var_sindicato,
+    tip: `<b>${c.etq}</b><br>${c.desde}-${c.hasta}<br>Afiliación ${C.signo(c.var_sindicato)} · asalariados ${C.signo(c.var_asalariados)}<br>Tasa: <b>${C.signo(c.var_densidad)}</b>` })),
+    { nombres: ["Asalariados", "Afiliación"], margen: 240, ref: 0, fmt: (v) => C.signo(v), ejeX: "variación en el periodo (%)" }));
+  document.querySelector("#t-crec tbody").innerHTML = D.crecimiento.map((c) => `<tr><td>${c.etq}</td><td data-v="${c.desde}">${c.desde}-${c.hasta}</td>
+    <td data-v="${c.var_sindicato}">${C.signo(c.var_sindicato)}<br><span class="desglose">${n(c.v0)} → ${n(c.v1)}</span></td><td data-v="${c.var_asalariados}">${C.signo(c.var_asalariados)}</td>
+    <td data-v="${c.var_densidad}" class="${c.var_densidad >= 0 ? "ok" : "mal"}">${C.signo(c.var_densidad)}</td><td>${C.badge(c.nivel0)} ${C.badge(c.nivel1)}</td></tr>`).join("");
+  C.ordenable(document.getElementById("t-crec"));
+
+  // 5. series
+  document.getElementById("ley-niv").innerHTML = ["A", "B", "C", "D", "E"].map((k) => `<span><i style="background:${C.colorNivel(k)}"></i>Nivel ${k}</span>`).join("");
+  const S = D.series, claves = Object.keys(S).filter((k) => S[k].length > 1);
+  let sel = "CCOO";
+  const pinta = () => {
+    const pts = S[sel];
+    const mejor = {};
+    pts.forEach((p) => { const c = D.cifras.find((x) => x.id === p.id); if (!mejor[p.anio] || c.puntos > mejor[p.anio].puntos) mejor[p.anio] = { ...p, puntos: c.puntos }; });
+    G.puntos("g-serie", pts.map((p) => ({ x: p.anio, y: p.v, color: C.colorNivel(p.nivel),
+      tip: `<b>${n(p.v)}</b> (${p.anio})<br>${p.literal}<br>${p.fuente}<br>Nivel ${p.nivel}` })),
+      { linea: Object.values(mejor).map((p) => ({ x: p.anio, y: p.v })) });
+    document.querySelector("#t-serie tbody").innerHTML = pts.map((p) => `<tr><td>${p.anio}</td><td>${n(p.v)}</td><td class="izq peq">${p.literal}</td><td class="izq peq"><a href="fuentes.html#c${p.id}">${p.fuente}</a></td><td>${C.badge(p.nivel)}</td></tr>`).join("");
+    document.querySelectorAll("#b-series button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.k === sel));
+  };
+  document.getElementById("b-series").innerHTML = claves.map((k) => `<button type="button" data-k="${k}">${k}</button>`).join("");
+  document.querySelectorAll("#b-series button").forEach((b) => (b.onclick = () => { sel = b.dataset.k; pinta(); }));
+  G.registrar(pinta);
+})();
+</script>
+</body>
+</html>

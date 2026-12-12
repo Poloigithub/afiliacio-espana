@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>Afiliación sindical por comunidades autónomas</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<nav class="indice">
+  <a href="#irpf">1 IRPF</a><a href="#ccoo">2 CCOO</a><a href="#ccoo-evol">3 CCOO frente al empleo</a>
+  <a href="#peso">4 Peso de CCOO</a><a href="#varios">5 Catalunya, Galicia, Euskadi</a><a href="#tabla">6 Tabla</a><a class="destacado" href="#lectura">Lectura</a>
+</nav>
+<main>
+<p class="cabecera">Afiliación sindical en España · Comunidades autónomas</p>
+<h1>La afiliación, comunidad por comunidad</h1>
+<p>No hay ningún sindicato, salvo CCOO, que publique su afiliación por comunidades. Para comparar territorios se usan dos medidas: las <b>declaraciones del IRPF con cuota sindical</b> (oficiales, todos los sindicatos, pero sin País Vasco ni Navarra) y la <b>tabla interna de CCOO</b> (marzo de 2021 y 2025, al corriente de pago). Las dos se dividen entre los <b>asalariados de la EPA</b> de cada comunidad.</p>
+
+<section id="irpf">
+<h2><span class="num">1</span>Declaraciones con cuota sindical por cada 100 asalariados (2024)</h2>
+<p class="entradilla">Calidad <span class="nivel nivel-A">A</span>: dato oficial de la AEAT, todos los sindicatos. Es un suelo: no cuenta a quien no declara.</p>
+<div class="grafico" id="m-irpf"></div>
+<p class="mapa-ayuda">Ctrl (o ⌘) + rueda, pellizco o botones para acercar; arrastra para mover.</p>
+<div class="grafico" id="g-irpf"></div>
+<p class="nota">AEAT, estadística de declarantes del IRPF 2024 (casilla de cuotas sindicales), recogida en el proyecto <a href="https://poloigithub.github.io/cuotas-sindicales/">¿Quién se desgrava la cuota sindical?</a>. Asalariados: EPA, media de 2024. País Vasco y Navarra tienen haciendas forales y no aparecen.</p>
+</section>
+
+<section id="ccoo">
+<h2><span class="num">2</span>Afiliación a CCOO por cada 100 asalariados (2025)</h2>
+<p class="entradilla">Calidad <span class="nivel nivel-A">A</span>: tabla interna de CCOO, marzo de 2025, cotizantes. Incluye pensionistas y parados afiliados.</p>
+<div class="grafico" id="m-ccoo"></div>
+<div class="grafico" id="g-ccoo"></div>
+</section>
+
+<section id="ccoo-evol">
+<h2><span class="num">3</span>CCOO frente al empleo, 2021-2025</h2>
+<p class="entradilla">Variación de los afiliados de CCOO y de los asalariados (EPA, media anual 2021 y 2025). En casi todas las comunidades el empleo crece y CCOO no: su tasa cae.</p>
+<div class="grafico" id="g-ccoo-evol"></div>
+<h3>Y con el IRPF, 2013-2024</h3>
+<p class="entradilla">Cambio de la tasa (declaraciones con cuota / asalariados) en once años. Positivo: la afiliación crece más que el empleo.</p>
+<div class="grafico" id="g-irpf-evol"></div>
+</section>
+
+<section id="peso">
+<h2><span class="num">4</span>¿Cuánto pesa CCOO en cada comunidad?</h2>
+<p class="entradilla">Afiliados de CCOO (2025) por cada 100 declaraciones con cuota sindical (2024). Cuanto más bajo, más espacio para otros sindicatos.</p>
+<div class="grafico" id="g-peso"></div>
+<p class="nota">Las dos cifras no miden lo mismo (CCOO incluye pensionistas y parados; el IRPF, solo a quien declara y deduce), así que la ratio sirve para comparar comunidades, no como cuota exacta. En Galicia (CIG) y Baleares, CCOO pesa menos; en Castilla-La Mancha y Catalunya, más.</p>
+</section>
+
+<section id="varios">
+<h2><span class="num">5</span>Donde hay cifras de varios sindicatos</h2>
+<p class="entradilla">Suma de las cifras declaradas de cada sindicato con dato, frente a los asalariados y al IRPF.</p>
+<div class="tabla-scroll"><table class="datos" id="t-varios"><thead><tr><th class="izq">Territorio</th><th>Suma con dato</th><th>Asalariados 2025</th><th>Tasa bruta</th><th>Tasa en activo (80 %)</th><th>IRPF 2024</th><th class="izq">Qué falta</th></tr></thead><tbody></tbody></table></div>
+<ul class="claves">
+  <li><b>Catalunya</b>: la suma (348.681) supera en un 14 % las declaraciones con cuota (305.266), la misma proporción que en el conjunto de España. Cuadra.</li>
+  <li><b>Galicia</b>: CIG y CCOO suman 131.700, y en el IRPF hay 153.966 declaraciones. Solo quedarían unas 22.000 para UGT, CSIF y el resto, cuando UGT tiene más delegados que CCOO en Galicia. O la CIG cuenta a mucha gente que no deduce (pensionistas, parados), o su "más de 86.000" es alto.</li>
+  <li><b>Euskadi y Navarra</b>: solo con ELA, LAB y CCOO ya se llega al 18,7 % de los asalariados, la tasa más alta de España, sin contar UGT ni ESK.</li>
+</ul>
+</section>
+
+<section id="tabla">
+<h2><span class="num">6</span>Tabla completa</h2>
+<div class="tabla-scroll"><table class="datos ordenable" id="t-ccaa"><thead><tr><th class="izq">Comunidad</th><th>Asalariados 2025</th><th>CCOO 2025</th><th>CCOO / asal.</th><th>CCOO 21-25</th><th>Asal. 21-25</th><th>IRPF 2024</th><th>IRPF / asal.</th><th>CCOO / IRPF</th><th>Delegados</th><th class="izq">Otros datos</th></tr></thead><tbody></tbody></table></div>
+<p class="nota">Delegados: total de la comunidad según la fuente disponible (Ministerio vía prensa, Xunta, Comunidad de Madrid, CCOO Andalucía); periodos distintos, no sumar. Pulsa en una cabecera para ordenar.</p>
+</section>
+
+<section id="lectura">
+<h2>Lectura</h2>
+<ul class="conclusiones">
+  <li><b>El norte se afilia más.</b> Asturias, La Rioja, Castilla y León y Cantabria (21-23 %; Ceuta, 28 %) tienen el doble de declaraciones con cuota por asalariado que Catalunya (9 %), Madrid o Baleares (11 %). Euskadi y Navarra, sin IRPF, superan el 18 % solo con tres sindicatos.</li>
+  <li><b>CCOO pierde peso en todas partes.</b> Entre 2021 y 2025 su tasa cae en 18 de 19 territorios; la excepción es Melilla, donde baja el empleo. Las mayores caídas: Extremadura (−21 %), C. Valenciana y Andalucía.</li>
+  <li><b>El IRPF matiza.</b> En once años (2013-2024), la tasa sube en Baleares, Castilla y León, Canarias y La Rioja, y cae con fuerza en Aragón, Asturias y Catalunya.</li>
+  <li><b>Lo que falta</b>: afiliación de UGT por comunidades (solo hay Catalunya, C. Valenciana y La Rioja) y de los sindicatos propios (Intersindical, STEI, SAT, CUT, CSI...).</li>
+</ul>
+</section>
+<footer>Datos: CCOO (tabla interna de afiliación, 13º Congreso CCOO Castilla y León), AEAT, INE (EPA), sindicatos y prensa. Elaboración propia.</footer>
+</main>
+<script src="datos.js"></script>
+<script src="geo_ccaa.js"></script>
+<script src="comun.js"></script>
+<script src="graficos.js"></script>
+<script>
+(function () {
+  const n = C.n, R = D.ccaa;
+  const orden = (k) => R.filter((r) => r[k] != null).sort((a, b) => b[k] - a[k]);
+  const val = (k, extra) => Object.fromEntries(R.filter((r) => r[k] != null).map((r) => [r.codigo, { v: r[k], nombre: r.nombre, extra: extra ? extra(r) : "" }]));
+  G.registrar(() => G.mapa("m-irpf", GEO_CCAA, val("irpf_sobre_asal", (r) => n(r.irpf_2024) + " declaraciones"), { fuera: ["15", "16"], fmt: (v) => n(v, 1) + " %", sinDato: () => "Hacienda foral: sin datos" }));
+  G.registrar(() => G.barras("g-irpf", orden("irpf_sobre_asal").map((r) => ({ etq: r.nombre, v: r.irpf_sobre_asal, tip: `<b>${r.nombre}</b><br>${n(r.irpf_2024)} declaraciones con cuota<br>${n(r.irpf_sobre_asal, 1)} por cada 100 asalariados` })), { fmt: (v) => n(v, 1) + " %", margen: 150 }));
+  G.registrar(() => G.mapa("m-ccoo", GEO_CCAA, val("dens_ccoo", (r) => n(r.ccoo_2025) + " afiliados"), { fuera: [], fmt: (v) => n(v, 1) + " %" }));
+  G.registrar(() => G.barras("g-ccoo", orden("dens_ccoo").map((r) => ({ etq: r.nombre, v: r.dens_ccoo, tip: `<b>${r.nombre}</b><br>${n(r.ccoo_2025)} afiliados a CCOO<br>${n(r.asal_2025)} asalariados` })), { fmt: (v) => n(v, 1) + " %", margen: 150 }));
+  G.registrar(() => G.pares("g-ccoo-evol", orden("var_asal").map((r) => ({ etq: r.nombre, a: r.var_asal, b: r.var_ccoo,
+    tip: `<b>${r.nombre}</b><br>CCOO ${C.signo(r.var_ccoo)} (${n(r.ccoo_2021)} → ${n(r.ccoo_2025)})<br>Asalariados ${C.signo(r.var_asal)}<br>Tasa ${C.signo(r.var_dens_ccoo)}` })),
+    { nombres: ["Asalariados", "CCOO"], margen: 150, ref: 0, ejeX: "variación 2021-2025 (%)" }));
+  G.registrar(() => G.pares("g-irpf-evol", orden("var_dens_irpf").map((r) => ({ etq: r.nombre, a: null, b: r.var_dens_irpf,
+    tip: `<b>${r.nombre}</b><br>Declaraciones ${C.signo(r.var_irpf)} · asalariados ${C.signo(r.var_asal_13_24)}<br>Tasa ${C.signo(r.var_dens_irpf)}` })),
+    { margen: 150, ref: 0, fmt: (v) => C.signo(v), ejeX: "cambio de la tasa 2013-2024 (%)" }));
+  G.registrar(() => G.barras("g-peso", orden("ccoo_sobre_irpf").map((r) => ({ etq: r.nombre, v: r.ccoo_sobre_irpf })), { fmt: (v) => n(v, 0), margen: 150 }));
+
+  document.querySelector("#t-varios tbody").innerHTML = D.territorios.map((t) => `<tr><td>${t.territorio}<br><span class="desglose">${t.detalle}</span></td><td>${n(t.suma)}</td><td>${n(t.asal)}</td><td>${C.pct(t.densidad)}</td><td>${C.pct(t.densidad_ocupados)}</td><td>${t.irpf ? n(t.irpf) : "foral"}</td><td class="izq peq">${t.falta}</td></tr>`).join("");
+  document.querySelector("#t-ccaa tbody").innerHTML = R.map((r) => `<tr><td>${r.nombre}</td><td data-v="${r.asal_2025}">${n(r.asal_2025)}</td>
+    <td data-v="${r.ccoo_2025 ?? ""}">${n(r.ccoo_2025)}</td><td data-v="${r.dens_ccoo ?? ""}">${C.pct(r.dens_ccoo)}</td>
+    <td data-v="${r.var_ccoo ?? ""}">${C.signo(r.var_ccoo)}</td><td data-v="${r.var_asal}">${C.signo(r.var_asal)}</td>
+    <td data-v="${r.irpf_2024 ?? -1}">${r.irpf_2024 ? n(r.irpf_2024) : "foral"}</td><td data-v="${r.irpf_sobre_asal ?? -1}">${C.pct(r.irpf_sobre_asal)}</td>
+    <td data-v="${r.ccoo_sobre_irpf ?? -1}">${r.ccoo_sobre_irpf ? n(r.ccoo_sobre_irpf, 0) : "—"}</td><td data-v="${r.delegados ?? -1}">${n(r.delegados)}</td><td class="izq peq">${r.otros}</td></tr>`).join("");
+  C.ordenable(document.getElementById("t-ccaa"));
+})();
+</script>
+</body>
+</html>

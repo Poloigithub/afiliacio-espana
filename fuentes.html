@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>Fuentes y calidad de cada cifra de afiliación sindical</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<nav class="indice">
+  <a href="#escala">1 La escala</a><a href="#cifras">2 Todas las cifras</a><a href="#reparto">3 Reparto por nivel</a><a href="#documentos">4 Documentos consultados</a>
+</nav>
+<main class="ancho">
+<p class="cabecera">Afiliación sindical en España · Fuentes y calidad</p>
+<h1>De dónde sale cada cifra y cuánto fiarse de ella</h1>
+<p>Cada cifra de afiliación, delegados o votos que usa esta web, con su fuente, su fecha y su nota de calidad. La nota no juzga al sindicato sino al <b>dato</b>: una cifra exacta de un informe de congreso reciente que cuadra con otras fuentes vale más que un "más de" dicho en una entrevista hace seis años.</p>
+
+<section id="escala">
+<h2><span class="num">1</span>La escala</h2>
+<div class="escala-niveles" id="niveles"></div>
+<div class="tabla-scroll"><table class="datos"><thead><tr><th class="izq">Criterio</th><th class="izq">Valores (puntos)</th></tr></thead><tbody id="t-pesos"></tbody></table></div>
+<p class="nota">Suma máxima posible: 40 + 25 + 15 + 20 + 10 = 110, recortada a 100. El año cuenta porque la pregunta es cuántas personas están afiliadas <b>hoy</b>: una cifra impecable de 2016 sirve para la serie histórica, pero no para el total actual. Por eso la tabla da también la nota <b>sin el año</b> (sobre 90, reescalada), que es la que interesa cuando se mira la evolución. Explicación completa en <a href="metodologia.html">Metodología</a>.</p>
+</section>
+
+<section id="cifras">
+<h2><span class="num">2</span>Todas las cifras</h2>
+<div class="filtros">
+  <input class="buscador" id="buscar" type="search" placeholder="Buscar sindicato, fuente, territorio..." aria-label="Buscar">
+  <select id="f-grupo" aria-label="Grupo"><option value="">Todos los grupos</option></select>
+  <select id="f-unidad" aria-label="Unidad"><option value="">Todas las medidas</option></select>
+  <label class="contador"><input type="checkbox" id="f-anio"> nota sin el año</label>
+</div>
+<div class="botones" id="f-nivel"></div>
+<p class="contador" id="contador"></p>
+<div class="tabla-scroll"><table class="datos ordenable" id="t-cifras">
+<thead><tr><th class="izq">Sindicato</th><th class="izq">Territorio</th><th>Cifra</th><th class="izq">Qué mide</th><th>Año</th><th class="izq">Fuente</th><th>Tipo</th><th>Puntos</th><th>Nivel</th></tr></thead><tbody></tbody></table></div>
+<p class="nota">Tipo de fuente: 1 oficial · 2 documento del propio sindicato · 3 académica · 4 encuesta · 5 prensa · 6 otros. Pasa el ratón por los puntos para ver el desglose. <a href="datos/cifras_calificadas.csv" download>Descargar todas las cifras (CSV)</a>.</p>
+</section>
+
+<section id="reparto">
+<h2><span class="num">3</span>Reparto por nivel</h2>
+<div class="dos"><div><p class="titulo-graf">Cifras por nivel</p><div class="grafico" id="g-niveles"></div></div>
+<div><p class="titulo-graf">Puntos medios según el origen</p><div class="grafico" id="g-origen"></div></div></div>
+<p class="nota">El origen pesa mucho, pero no lo decide todo: una nota de prensa con una cifra exacta, reciente y contrastada (Fetico 2025, votos del Consejo de Policía) puede quedar en A o B, y un documento interno antiguo o redondo (CGT 2001, Pensionistas CCOO 2020) bajar a C.</p>
+</section>
+
+<section id="documentos">
+<h2><span class="num">4</span>Documentos consultados</h2>
+<p class="entradilla">Todos los documentos que se revisaron en la investigación (también los que dieron datos de subvenciones, cuentas o delegados), con la fiabilidad que se les asignó entonces. ★ = prioritario para descargar y guardar.</p>
+<input class="buscador" id="buscar-doc" type="search" placeholder="Buscar documento..." aria-label="Buscar documento">
+<div class="tabla-scroll"><table class="datos ordenable" id="t-docs"><thead><tr><th class="izq">Documento</th><th>Tipo</th><th class="izq">Fiabilidad</th><th>★</th><th class="izq">Ámbito</th></tr></thead><tbody></tbody></table></div>
+</section>
+<footer>Clasificación de calidad: elaboración propia a partir de la investigación de diciembre de 2026.</footer>
+</main>
+<script src="datos.js"></script>
+<script src="comun.js"></script>
+<script src="graficos.js"></script>
+<script>
+(function () {
+  const n = C.n, E = D.escala;
+  document.getElementById("niveles").innerHTML = Object.entries(E.niveles).map(([k, t]) => `<div>${C.badge(k)}<span class="desglose">${{ A: "80-100", B: "65-79", C: "50-64", D: "35-49", E: "0-34" }[k]} pts</span><span>${t}</span></div>`).join("");
+  const fila = (crit, k) => `<tr><td class="izq">${crit}</td><td class="izq peq">${Object.entries(E.pesos[k]).map(([c, p]) => `${E.etiquetas[k][c]} <b>${p}</b>`).join(" · ")}</td></tr>`;
+  document.getElementById("t-pesos").innerHTML = fila("Origen", "origen") + fila("Precisión", "precision") + fila("Qué mide", "medida") +
+    `<tr><td class="izq">Año del dato</td><td class="izq peq">2025-2026 <b>20</b> · 2023-2024 <b>14</b> · 2020-2022 <b>8</b> · 2015-2019 <b>3</b> · antes o sin fecha <b>0</b></td></tr>
+     <tr><td class="izq">Contraste</td><td class="izq peq">Cuadra con fuente independiente <b>+10</b> · coherente con cuentas o serie propia <b>+5</b> · sin contraste <b>0</b> · algo desviada <b>−5</b> · choca con otra fuente <b>−10</b></td></tr>`;
+
+  const T = document.querySelector("#t-cifras tbody"), sinAnio = document.getElementById("f-anio");
+  const grupos = [...new Set(D.cifras.map((c) => c.grupo))], unidades = [...new Set(D.cifras.map((c) => c.unidad))];
+  document.getElementById("f-grupo").innerHTML += grupos.map((g) => `<option>${g}</option>`).join("");
+  document.getElementById("f-unidad").innerHTML += unidades.map((u) => `<option value="${u}">${C.unidadTxt[u] || u}</option>`).join("");
+  const niveles = new Set(["A", "B", "C", "D", "E"]);
+  document.getElementById("f-nivel").innerHTML = ["A", "B", "C", "D", "E"].map((k) => `<button type="button" data-k="${k}" aria-pressed="true">Nivel ${k}</button>`).join("");
+  const pinta = () => {
+    const sa = sinAnio.checked;
+    T.innerHTML = D.cifras.map((c) => {
+      const pts = sa ? Math.round(c.puntos_sin_anio / 90 * 100) : c.puntos, niv = sa ? c.nivel_sin_anio : c.nivel;
+      return `<tr id="c${c.id}" data-nivel="${niv}" data-grupo="${c.grupo}" data-unidad="${c.unidad}">
+      <td>${c.sindicato}<br><span class="desglose">${c.ambito}</span></td><td class="izq">${c.territorio}</td>
+      <td data-v="${c.valor}"><b>${C.valor(c)}</b><br><span class="desglose">${C.unidadTxt[c.unidad] || c.unidad}</span></td>
+      <td class="izq peq">${c.literal}${c.nota_contraste ? `<br><i>${c.nota_contraste}</i>` : ""}</td>
+      <td data-v="${c.anio ?? 0}">${c.fecha}</td><td class="izq peq"><a href="${c.url}" target="_blank" rel="noopener">${c.fuente}</a></td>
+      <td data-v="${c.tipo_fuente}">${c.tipo_fuente}</td><td data-v="${pts}" title="${C.desglose(c)}">${pts}</td><td data-v="${pts}">${C.badge(niv)}</td></tr>`;
+    }).join("");
+    filtra();
+  };
+  const filtra = () => {
+    const q = document.getElementById("buscar").value.toLowerCase(), g = document.getElementById("f-grupo").value, u = document.getElementById("f-unidad").value;
+    let k = 0;
+    [...T.rows].forEach((r) => {
+      const ok = niveles.has(r.dataset.nivel) && (!g || r.dataset.grupo === g) && (!u || r.dataset.unidad === u) && (!q || r.textContent.toLowerCase().includes(q));
+      r.classList.toggle("desmarcado", !ok); if (ok) k++;
+    });
+    document.getElementById("contador").textContent = `${k} de ${D.cifras.length} cifras`;
+  };
+  ["buscar", "f-grupo", "f-unidad"].forEach((id) => document.getElementById(id).addEventListener("input", filtra));
+  sinAnio.addEventListener("change", pinta);
+  document.querySelectorAll("#f-nivel button").forEach((b) => (b.onclick = () => {
+    const on = b.getAttribute("aria-pressed") !== "true"; b.setAttribute("aria-pressed", on);
+    on ? niveles.add(b.dataset.k) : niveles.delete(b.dataset.k); filtra();
+  }));
+  pinta();
+  C.ordenable(document.getElementById("t-cifras"));
+  if (location.hash.startsWith("#c")) { const r = document.querySelector(location.hash); if (r) { r.style.background = "#fff6d6"; r.scrollIntoView({ block: "center" }); } }
+
+  const cuenta = {}; D.cifras.forEach((c) => (cuenta[c.nivel] = (cuenta[c.nivel] || 0) + 1));
+  G.registrar(() => G.columnas("g-niveles", ["A", "B", "C", "D", "E"].map((k) => ({ etq: k, v: cuenta[k] || 0 })), { fmt: (v) => n(v), alto: 220 }));
+  const og = {}; D.cifras.forEach((c) => { (og[c.origen] = og[c.origen] || []).push(c.puntos); });
+  G.registrar(() => G.barras("g-origen", Object.entries(og).map(([k, v]) => ({ etq: E.etiquetas.origen[k].replace(/ \(.*\)/, ""), v: v.reduce((a, b) => a + b, 0) / v.length,
+    tip: `<b>${E.etiquetas.origen[k]}</b><br>${v.length} cifras · media ${n(v.reduce((a, b) => a + b, 0) / v.length, 0)} puntos` })).sort((a, b) => b.v - a.v), { fmt: (v) => n(v, 0), margen: 170 }));
+
+  const TD = document.querySelector("#t-docs tbody");
+  TD.innerHTML = D.documentos.map((d) => `<tr><td><a href="${d.url}" target="_blank" rel="noopener">${d.documento}</a></td><td data-v="${d.tipo}">${d.tipo}</td><td class="izq peq">${d.fiabilidad}</td><td>${d.prioritario ? "★" : ""}</td><td class="izq peq">${d.libro === "catalunya" ? "Catalunya" : d.hoja === "Fuentes_CCAA" ? "Comunidades" : "España"}</td></tr>`).join("");
+  document.getElementById("buscar-doc").addEventListener("input", (e) => { const q = e.target.value.toLowerCase(); [...TD.rows].forEach((r) => r.classList.toggle("desmarcado", q && !r.textContent.toLowerCase().includes(q))); });
+  C.ordenable(document.getElementById("t-docs"));
+})();
+</script>
+</body>
+</html>

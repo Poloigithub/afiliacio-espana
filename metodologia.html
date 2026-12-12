@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>Metodología · Afiliación sindical en España</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<nav class="indice">
+  <a href="#pregunta">1 Pregunta</a><a href="#busqueda">2 Búsqueda</a><a href="#escala">3 Escala de calidad</a><a href="#ejemplos">4 Ejemplos</a>
+  <a href="#total">5 Total</a><a href="#ocde">6 OCDE y EPA</a><a href="#evolucion">7 Evolución</a><a href="#ccaa">8 Comunidades</a><a href="#limites">9 Límites</a>
+</nav>
+<main>
+<p class="cabecera">Afiliación sindical en España · Metodología</p>
+<h1>Cómo se hizo</h1>
+<p>Esta página explica cada paso: dónde se buscó, cómo se puntúa cada cifra, cómo se estima el total y cómo se compara con la OCDE, el IRPF y la EPA. La misma documentación está en archivos Markdown en la carpeta de trabajo del proyecto.</p>
+
+<section id="pregunta">
+<h2><span class="num">1</span>La pregunta</h2>
+<p>¿Cuántas personas están afiliadas a cada sindicato en España, con qué fuentes y con qué grado de fiabilidad? En España <b>no existe ningún registro oficial de afiliados</b>. Lo único oficial es el número de delegados (Ministerio de Trabajo y comunidades), los votos en los Consejos de Policía y Guardia Civil, y las declaraciones del IRPF que deducen cuota sindical, que miden afiliación de forma indirecta y sin distinguir sindicato.</p>
+</section>
+
+<section id="busqueda">
+<h2><span class="num">2</span>Búsqueda y contraste</h2>
+<p>La investigación (diciembre de 2026) buscó, por este orden: documentos oficiales (BOE, Ministerio, AEAT, boletines autonómicos), documentos del propio sindicato (memorias, informes y normas de congreso, cuentas), estudios académicos (Fundación 1º de Mayo, OCDE/ICTWSS) y, solo si no había otra cosa, prensa. Cada cifra se guardó con su fecha, su expresión literal ("más de", "cerca de") y qué mide.</p>
+<p>Contrastes usados:</p>
+<ul>
+  <li><b>Tres cifras de una misma organización</b>: al corriente de pago, registrados y afiliados algún mes del año. En CCOO, 961.930 frente a 1.088.772 (un 13 % más). Para sumar se usa siempre la de al corriente.</li>
+  <li><b>Suma territorial frente a total</b>: la tabla de CCOO por comunidades suma exactamente su total.</li>
+  <li><b>Delegados al congreso frente a afiliación</b>: los delegados se reparten según las cuotas pagadas; la federación de Servicios de CCOO tiene el 20,6 % de los delegados y el 20,9 % de la afiliación.</li>
+  <li><b>Votos frente a afiliados</b> en la policía.</li>
+  <li><b>Cuotas entre cuota media</b> cuando hay cuentas publicadas (CSIF, ELA).</li>
+</ul>
+</section>
+
+<section id="escala">
+<h2><span class="num">3</span>La escala de calidad</h2>
+<p>Cada cifra recibe puntos en cinco criterios. Se suman y se recortan a 100.</p>
+<div class="tabla-scroll"><table class="datos"><thead><tr><th class="izq">Criterio</th><th class="izq">Por qué</th><th class="izq">Valores</th></tr></thead><tbody>
+<tr><td class="izq"><b>Origen</b> (hasta 40)</td><td class="izq peq">Quién publica y en qué documento. Un registro oficial no tiene interés en inflar; un informe de congreso se usa para repartir delegados y tiene consecuencias internas; una nota de prensa o una entrevista no.</td><td class="izq peq">Oficial 40 · documento interno (congreso, memoria, cuentas) 34 · académica u organismo internacional 32 · encuesta 24 · nota o web del sindicato 22 · prensa 16 · Wikipedia, blogs, foros 6</td></tr>
+<tr><td class="izq"><b>Precisión</b> (hasta 25)</td><td class="izq peq">Una cifra exacta y fechada se puede comprobar; "más de 100.000" no.</td><td class="izq peq">Exacta y fechada 25 · exacta sin fecha clara 18 · redondeada 12 · deducida 8 · estimación 4</td></tr>
+<tr><td class="izq"><b>Qué mide</b> (hasta 15)</td><td class="izq peq">Al corriente de pago es lo comparable entre sindicatos y con la OCDE. "Afiliados algún mes del año" infla un 13 %.</td><td class="izq peq">Al corriente o recuento oficial 15 · afiliados sin precisar 9 · indicador indirecto (IRPF) 9 · algún mes del año o suma 7</td></tr>
+<tr><td class="izq"><b>Año</b> (hasta 20)</td><td class="izq peq">La pregunta es cuántos hay hoy. Una cifra vieja puede ser correcta para su año y aun así no servir para el total actual.</td><td class="izq peq">2025-2026 20 · 2023-2024 14 · 2020-2022 8 · 2015-2019 3 · antes o sin fecha 0</td></tr>
+<tr><td class="izq"><b>Contraste</b> (±10)</td><td class="izq peq">Si otra fuente independiente dice lo mismo, sube; si la contradice, baja.</td><td class="izq peq">Cuadra +10 · coherente con cuentas o serie propia +5 · nada 0 · algo desviada −5 · choca −10</td></tr>
+</tbody></table></div>
+<div class="escala-niveles">
+  <div><span class="nivel nivel-A">A</span><span class="desglose">80-100</span><span>Muy fiable: documento oficial o interno, exacto, reciente y contrastado.</span></div>
+  <div><span class="nivel nivel-B">B</span><span class="desglose">65-79</span><span>Fiable: buena fuente, pero redondeada, sin contraste o algo antigua.</span></div>
+  <div><span class="nivel nivel-C">C</span><span class="desglose">50-64</span><span>Aceptable con cautela: prensa o cifra redonda; el orden de magnitud es correcto.</span></div>
+  <div><span class="nivel nivel-D">D</span><span class="desglose">35-49</span><span>Débil: antigua, deducida o que choca con otras fuentes.</span></div>
+  <div><span class="nivel nivel-E">E</span><span class="desglose">0-34</span><span>No usar salvo como pista: sin fuente primaria o desmentida.</span></div>
+</div>
+<p class="nota-metodo"><b>Nota con y sin año.</b> Para el total actual se usa la nota completa. Para las series históricas interesa saber si el dato era bueno <i>en su año</i>: la página de fuentes permite ver la nota sin el criterio del año (sobre 90 y reescalada a 100).</p>
+</section>
+
+<section id="ejemplos">
+<h2><span class="num">4</span>Ejemplos</h2>
+<div class="tabla-scroll"><table class="datos"><thead><tr><th class="izq">Cifra</th><th>Origen</th><th>Precisión</th><th>Medida</th><th>Año</th><th>Contraste</th><th>Total</th></tr></thead><tbody id="t-ej"></tbody></table></div>
+</section>
+
+<section id="total">
+<h2><span class="num">5</span>Cómo se estima el total</h2>
+<ol>
+  <li>Para cada sindicato se toma la cifra con más puntos entre las recientes, y preferentemente la de "al corriente de pago".</li>
+  <li>Cuando hay dudas se da un rango (USO, SATSE, CGT, Fetico).</li>
+  <li>Se evita contar dos veces: USOC está dentro de USO; CGT Catalunya, dentro de CGT; Intersindical (CSC), dentro de la Coordinadora de los pueblos, a la que se le restan los afiliados de LAB.</li>
+  <li>Se añade un bloque de 50.000-150.000 para los sindicatos que no publican ninguna cifra (CNT, CO.BAS, STEs, ANPE, FSIE, CEP, AUGC, SEMAF, SEPLA, médicos...). Es una estimación propia y se marca así.</li>
+  <li>Se suma por nivel de calidad para saber qué parte del total está verificada.</li>
+</ol>
+</section>
+
+<section id="ocde">
+<h2><span class="num">6</span>Comparación con la OCDE, el IRPF y la EPA</h2>
+<p>La OCDE (base AIAS-ICTWSS) calcula la <b>tasa de afiliación</b> como afiliados asalariados en activo entre el total de asalariados. Los sindicatos cuentan además a pensionistas y parados. Para compararlo:</p>
+<ul>
+  <li><b>Asalariados</b>: EPA del INE (tabla 65325, asalariados por comunidad), media de los cuatro trimestres de cada año. 2023: 17,96 M; 2025: 18,94 M; 2026 (tres trimestres): 19,44 M.</li>
+  <li><b>Afiliados según la OCDE</b> = tasa × asalariados. Como la OCDE solo llega a 2023, para 2025 se supone que la tasa se mantiene en el 12,5 %.</li>
+  <li><b>Parte en activo</b> de la afiliación sindical: 80 % (rango 75-85 %). Referencia: CCOO Andalucía declara un 82,3 % de afiliados ocupados.</li>
+  <li><b>IRPF</b>: declaraciones que deducen cuota sindical (AEAT). Es un suelo: no incluye País Vasco ni Navarra, ni a quien no declara; una declaración conjunta puede llevar a dos afiliados.</li>
+  <li><b>"Cuánta gente falta"</b> se calcula de dos maneras: lo que falta a la suma de cifras A y B para llegar al total que implica la OCDE (con pensionistas y parados), y lo que faltaría a España para llegar a la media de la OCDE (15,2 % en 2024).</li>
+</ul>
+</section>
+
+<section id="evolucion">
+<h2><span class="num">7</span>Evolución frente al empleo</h2>
+<p>Para saber si un sindicato gana peso no basta con que gane afiliados: tiene que crecer más que el empleo asalariado. Para cada sindicato con dos cifras comparables se calcula:</p>
+<p class="nota-metodo">cambio de la tasa = (afiliados final ÷ afiliados inicial) ÷ (asalariados final ÷ asalariados inicial) − 1</p>
+<p>con los asalariados del mismo territorio (España, País Vasco + Navarra, Galicia o Cataluña) y la media de los mismos años. Si las dos cifras tienen notas distintas, se muestran las dos.</p>
+</section>
+
+<section id="ccaa">
+<h2><span class="num">8</span>Comunidades</h2>
+<p>Se usan dos medidas homogéneas: el IRPF por comunidad (todos los sindicatos, régimen común, 2013-2024) y la tabla interna de CCOO (marzo de 2021 y 2025). Ambas se dividen por los asalariados de la EPA de la misma comunidad. Para Catalunya, Galicia y Euskadi-Navarra, donde hay cifras de varios sindicatos, se suman y se comparan con el IRPF.</p>
+</section>
+
+<section id="limites">
+<h2><span class="num">9</span>Límites</h2>
+<ul>
+  <li>Casi todas las cifras de afiliación son autodeclaradas.</li>
+  <li>UGT, CSIF, CGT y la mayoría de sindicatos profesionales no publican documentos con su afiliación; sus cifras salen de la prensa.</li>
+  <li>Las cifras tienen fechas distintas (2024-2026). Sumarlas da un orden de magnitud, no un recuento.</li>
+  <li>Los pesos de la escala son una decisión propia, razonada pero discutible. Con otros pesos cambiarían algunas notas, no el orden general.</li>
+  <li>El porcentaje de afiliados en activo (80 %) es una referencia de una sola organización y comunidad.</li>
+  <li>Muchos PDF de los sindicatos no se pudieron descargar durante la investigación; están marcados ★ en la lista de documentos.</li>
+</ul>
+</section>
+<footer>Datos y notas: elaboración propia. Fuentes en <a href="fuentes.html">Fuentes y calidad</a>.</footer>
+</main>
+<script src="datos.js"></script>
+<script src="comun.js"></script>
+<script>
+(function () {
+  const ej = [["CCOO", 961930], ["UGT", 850000], ["CGT", 100000], ["JUPOL", 25000], ["Fetico", 88000], ["CGT", 102874], ["Declaraciones IRPF con cuota sindical", 2277868]];
+  document.getElementById("t-ej").innerHTML = ej.map(([s, v]) => {
+    const c = D.cifras.find((x) => x.sindicato === s && x.valor === v);
+    return `<tr><td class="izq">${c.sindicato} · ${C.n(c.valor)} (${c.fecha})<br><span class="desglose">${c.fuente}</span></td><td>${c.p_origen}</td><td>${c.p_precision}</td><td>${c.p_medida}</td><td>${c.p_vigencia}</td><td>${c.p_contraste > 0 ? "+" : ""}${c.p_contraste}</td><td>${c.puntos} ${C.badge(c.nivel)}</td></tr>`;
+  }).join("");
+})();
+</script>
+</body>
+</html>
