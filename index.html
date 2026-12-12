@@ -151,7 +151,7 @@
   // 5. crecimiento
   const cr = D.crecimiento.filter((c) => !c.etq.startsWith("Declaraciones IRPF con cuota") || c.desde === 2013);
   G.registrar(() => G.pares("g-crec", cr.map((c) => ({ etq: c.etq.replace(" (suma de prensa)", ""), a: c.var_asalariados, b: c.var_sindicato,
-    tip: `<b>${c.etq}</b><br>${c.desde}-${c.hasta}<br>Sindicato: <b>${C.signo(c.var_sindicato)}</b> (${n(c.v0)} → ${n(c.v1)})<br>Asalariados (${c.territorio}): <b>${C.signo(c.var_asalariados)}</b><br>Tasa: <b>${C.signo(c.var_densidad)}</b>` })),
+    tip: `<b>${c.etq}</b><br>${c.desde}-${c.hasta}<br>Sindicato: <b>${C.signo(c.var_sindicato)}</b> (${n(c.v0)} → ${n(c.v1)})<br>Asalariados (${c.territorio}): <b>${C.signo(c.var_asalariados)}</b><br>Tasa: <b>${C.signo(c.var_densidad)}</b>${c.nota ? `<br><i>${c.nota}</i>` : ""}` })),
     { nombres: ["Asalariados", "Afiliación"], margen: 240, ref: 0, fmt: (v) => C.signo(v), ejeX: "variación en el periodo (%)" }));
 })();
 </script>

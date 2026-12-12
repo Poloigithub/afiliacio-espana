@@ -62,7 +62,7 @@
   <li><b>Más afiliados, menos tasa.</b> Las declaraciones con cuota sindical suben un 23 % entre 2013 y 2024, pero los asalariados un 31 %: la tasa baja un 6 %. Según la OCDE, el número de afiliados en activo está casi plano desde 2013 (2,27 M → 2,25 M).</li>
   <li><b>Desde 2020, estabilidad.</b> El IRPF muestra una tasa estable en torno al 13,2 % de los asalariados de régimen común desde 2020. La caída que da la OCDE no aparece en los datos fiscales.</li>
   <li><b>Los grandes pierden peso.</b> CCOO baja un 1,5 % entre 2021 y 2025 y UGT apenas sube: con el empleo creciendo un 14 %, su tasa cae más de un 12 %.</li>
-  <li><b>Quién gana peso.</b> CSIF (+30 % desde 2017, ligado al empleo público), CIG (+32 % desde 2016), LAB (ligeramente) y CGT en Catalunya (+83 % desde 2014, el crecimiento más fuerte con datos fiables).</li>
+  <li><b>Quién gana peso.</b> CSIF (+30 % desde 2017, ligado al empleo público), CIG (+32 % desde 2016), LAB (ligeramente) y CGT: en Catalunya +83 % desde 2014, el crecimiento más fuerte con datos fiables; en el conjunto de España pasa de unos 50.000 (2001) a más de 100.000 (2026), el doble, frente a un 43 % más de asalariados, aunque con dos cifras redondas.</li>
 </ul>
 </section>
 <footer>Datos: OCDE/AIAS-ICTWSS, INE (EPA, tabla 65325), AEAT (estadística de declarantes del IRPF), sindicatos y prensa. Elaboración propia.</footer>
@@ -97,9 +97,9 @@
   // 4. crecimiento
   const cr = D.crecimiento.filter((c) => !c.etq.startsWith("Declaraciones IRPF con cuota") || c.desde === 2013);
   G.registrar(() => G.pares("g-crec", cr.map((c) => ({ etq: c.etq.replace(" (suma de prensa)", ""), a: c.var_asalariados, b: c.var_sindicato,
-    tip: `<b>${c.etq}</b><br>${c.desde}-${c.hasta}<br>Afiliación ${C.signo(c.var_sindicato)} · asalariados ${C.signo(c.var_asalariados)}<br>Tasa: <b>${C.signo(c.var_densidad)}</b>` })),
+    tip: `<b>${c.etq}</b><br>${c.desde}-${c.hasta}<br>Afiliación ${C.signo(c.var_sindicato)} · asalariados ${C.signo(c.var_asalariados)}<br>Tasa: <b>${C.signo(c.var_densidad)}</b>${c.nota ? `<br><i>${c.nota}</i>` : ""}` })),
     { nombres: ["Asalariados", "Afiliación"], margen: 240, ref: 0, fmt: (v) => C.signo(v), ejeX: "variación en el periodo (%)" }));
-  document.querySelector("#t-crec tbody").innerHTML = D.crecimiento.map((c) => `<tr><td>${c.etq}</td><td data-v="${c.desde}">${c.desde}-${c.hasta}</td>
+  document.querySelector("#t-crec tbody").innerHTML = D.crecimiento.map((c) => `<tr><td>${c.etq}${c.nota ? `<br><span class="desglose">${c.nota}</span>` : ""}</td><td data-v="${c.desde}">${c.desde}-${c.hasta}</td>
     <td data-v="${c.var_sindicato}">${C.signo(c.var_sindicato)}<br><span class="desglose">${n(c.v0)} → ${n(c.v1)}</span></td><td data-v="${c.var_asalariados}">${C.signo(c.var_asalariados)}</td>
     <td data-v="${c.var_densidad}" class="${c.var_densidad >= 0 ? "ok" : "mal"}">${C.signo(c.var_densidad)}</td><td>${C.badge(c.nivel0)} ${C.badge(c.nivel1)}</td></tr>`).join("");
   C.ordenable(document.getElementById("t-crec"));

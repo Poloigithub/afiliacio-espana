@@ -10,7 +10,7 @@
 <body>
 <nav class="indice">
   <a href="#irpf">1 IRPF</a><a href="#ccoo">2 CCOO</a><a href="#ccoo-evol">3 CCOO frente al empleo</a>
-  <a href="#peso">4 Peso de CCOO</a><a href="#varios">5 Catalunya, Galicia, Euskadi</a><a href="#tabla">6 Tabla</a><a class="destacado" href="#lectura">Lectura</a>
+  <a href="#peso">4 Peso de CCOO</a><a href="#varios">5 Catalunya, Galicia, Euskadi</a><a href="#catalunya">6 Catalunya por sindicato</a><a href="#tabla">7 Tabla</a><a class="destacado" href="#lectura">Lectura</a>
 </nav>
 <main>
 <p class="cabecera">Afiliación sindical en España · Comunidades autónomas</p>
@@ -60,8 +60,22 @@
 </ul>
 </section>
 
+<section id="catalunya">
+<h2><span class="num">6</span>Catalunya, sindicato a sindicato</h2>
+<p class="entradilla">Es la comunidad con más datos: afiliación de siete sindicatos, su variación en cinco años (prensa, octubre de 2026, con datos de los sindicatos) y los delegados de 2025 (Memòria de CCOO de Catalunya). Asalariados de Catalunya: <span id="cat-asal"></span>.</p>
+<div class="grafico" id="g-cat"></div>
+<div class="tabla-scroll"><table class="datos ordenable" id="t-cat"><thead><tr><th class="izq">Sindicato</th><th>Afiliados (último dato)</th><th>% afiliación</th><th>Delegados 2025</th><th>% delegados</th><th>Afiliados por delegado</th><th>Afiliación 5 años</th><th>Asalariados</th><th>Tasa</th></tr></thead><tbody></tbody></table></div>
+<p class="nota">Los porcentajes de afiliación se calculan sobre la suma de los siete sindicatos con dato (348.681). Los de delegados, sobre los 63.751 de la Memòria de CCOO de Catalunya 2025, que incluyen a sindicatos sin cifra de afiliación (IAC, CSIF y otros). Los valores de 2020 se deducen de la variación que da la prensa (nivel D): sirven para el sentido del cambio, no como cifra exacta. Metges de Catalunya compara 2021 con 2025.</p>
+<ul class="claves">
+  <li><b>CCOO y UGT se estancan</b> (−0,9 % y +0,1 % en cinco años) mientras los asalariados suben un 19,7 % (un 15 % incluso tomando 2019, antes de la pandemia): su tasa cae alrededor de un 17 %. Siguen teniendo el 76 % de la afiliación con dato y el 78 % de los delegados.</li>
+  <li><b>CGT es la que más crece</b> (+40 %; su tasa sube un 17 %) y la tercera en afiliación, pero solo la cuarta en delegados: tiene 11,6 afiliados por delegado, el doble que CCOO (5,8) o UGT (5,0). Afilia más de lo que se traduce en representación.</li>
+  <li><b>Intersindical y Metges</b> también ganan peso (+34 % cada una). USOC crece (+9 %), pero menos que el empleo.</li>
+  <li><b>El IRPF crece más que la suma.</b> Las declaraciones con cuota en Catalunya pasan de <span id="cat-irpf"></span> (+15 %); la suma de CCOO, UGT, CGT, USOC e Intersindical, solo un 3 %. El resto del aumento debe estar en sindicatos sin cifra (IAC, CSIF, profesionales) o en cifras sindicales que no se actualizan.</li>
+</ul>
+</section>
+
 <section id="tabla">
-<h2><span class="num">6</span>Tabla completa</h2>
+<h2><span class="num">7</span>Tabla completa</h2>
 <div class="tabla-scroll"><table class="datos ordenable" id="t-ccaa"><thead><tr><th class="izq">Comunidad</th><th>Asalariados 2025</th><th>CCOO 2025</th><th>CCOO / asal.</th><th>CCOO 21-25</th><th>Asal. 21-25</th><th>IRPF 2024</th><th>IRPF / asal.</th><th>CCOO / IRPF</th><th>Delegados</th><th class="izq">Otros datos</th></tr></thead><tbody></tbody></table></div>
 <p class="nota">Delegados: total de la comunidad según la fuente disponible (Ministerio vía prensa, Xunta, Comunidad de Madrid, CCOO Andalucía); periodos distintos, no sumar. Pulsa en una cabecera para ordenar.</p>
 </section>
@@ -98,6 +112,19 @@
     { margen: 150, ref: 0, fmt: (v) => C.signo(v), ejeX: "cambio de la tasa 2013-2024 (%)" }));
   G.registrar(() => G.barras("g-peso", orden("ccoo_sobre_irpf").map((r) => ({ etq: r.nombre, v: r.ccoo_sobre_irpf })), { fmt: (v) => n(v, 0), margen: 150 }));
 
+  const K = D.catalunya;
+  document.getElementById("cat-asal").textContent = `${C.mill(K.asal_2020)} en 2020 y ${C.mill(K.asal_2025)} en 2025 (EPA, media anual)`;
+  document.getElementById("cat-irpf").textContent = `${n(K.irpf_2020)} (2020) a ${n(K.irpf_2024)} (2024), con los asalariados un 17,6 % arriba`;
+  const kc = K.sindicatos.filter((r) => r.var_sindicato != null).sort((a, b) => b.var_densidad - a.var_densidad);
+  G.registrar(() => G.pares("g-cat", kc.map((r) => ({ etq: r.sindicato, a: r.var_asalariados, b: r.var_sindicato,
+    tip: `<b>${r.sindicato}</b><br>${r.desde}-2025: ${n(r.v0)} → ${n(r.v1)} (${C.signo(r.var_sindicato)})<br>Asalariados ${C.signo(r.var_asalariados)}<br>Tasa <b>${C.signo(r.var_densidad)}</b>` })),
+    { nombres: ["Asalariados", "Afiliación"], margen: 170, ref: 0, fmt: (v) => C.signo(v), ejeX: "variación hasta 2025 (%)" }));
+  document.querySelector("#t-cat tbody").innerHTML = K.sindicatos.map((r) => `<tr><td>${r.sindicato}</td><td data-v="${r.ultima}">${n(r.ultima)}</td><td data-v="${r.pct_afil}">${C.pct(r.pct_afil)}</td>
+    <td data-v="${r.delegados ?? -1}">${n(r.delegados)}</td><td data-v="${r.pct_deleg ?? -1}">${C.pct(r.pct_deleg)}</td><td data-v="${r.afil_por_delegado ?? -1}">${r.afil_por_delegado ? n(r.afil_por_delegado, 1) : "—"}</td>
+    <td data-v="${r.var_sindicato ?? -999}">${r.var_sindicato != null ? C.signo(r.var_sindicato) + `<br><span class="desglose">${r.desde}-2025</span>` : "—"}</td>
+    <td data-v="${r.var_asalariados ?? -999}">${r.var_asalariados != null ? C.signo(r.var_asalariados) : "—"}</td>
+    <td data-v="${r.var_densidad ?? -999}" class="${r.var_densidad == null ? "" : r.var_densidad >= 0 ? "ok" : "mal"}">${r.var_densidad != null ? C.signo(r.var_densidad) : "—"}</td></tr>`).join("");
+  C.ordenable(document.getElementById("t-cat"));
   document.querySelector("#t-varios tbody").innerHTML = D.territorios.map((t) => `<tr><td>${t.territorio}<br><span class="desglose">${t.detalle}</span></td><td>${n(t.suma)}</td><td>${n(t.asal)}</td><td>${C.pct(t.densidad)}</td><td>${C.pct(t.densidad_ocupados)}</td><td>${t.irpf ? n(t.irpf) : "foral"}</td><td class="izq peq">${t.falta}</td></tr>`).join("");
   document.querySelector("#t-ccaa tbody").innerHTML = R.map((r) => `<tr><td>${r.nombre}</td><td data-v="${r.asal_2025}">${n(r.asal_2025)}</td>
     <td data-v="${r.ccoo_2025 ?? ""}">${n(r.ccoo_2025)}</td><td data-v="${r.dens_ccoo ?? ""}">${C.pct(r.dens_ccoo)}</td>
