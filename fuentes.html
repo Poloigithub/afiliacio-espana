@@ -79,7 +79,7 @@
       <td>${c.sindicato}<br><span class="desglose">${c.ambito}</span></td><td class="izq">${c.territorio}</td>
       <td data-v="${c.valor}"><b>${C.valor(c)}</b><br><span class="desglose">${C.unidadTxt[c.unidad] || c.unidad}</span></td>
       <td class="izq peq">${c.literal}${c.nota_contraste ? `<br><i>${c.nota_contraste}</i>` : ""}</td>
-      <td data-v="${c.anio ?? 0}">${c.fecha}</td><td class="izq peq"><a href="${c.url}" target="_blank" rel="noopener">${c.fuente}</a></td>
+      <td data-v="${c.anio ?? 0}">${c.fecha}</td><td class="izq peq">${c.url ? `<a href="${c.url}" target="_blank" rel="noopener">${c.fuente}</a>` : c.fuente}</td>
       <td data-v="${c.tipo_fuente}">${c.tipo_fuente}</td><td data-v="${pts}" title="${C.desglose(c)}">${pts}</td><td data-v="${pts}">${C.badge(niv)}</td></tr>`;
     }).join("");
     filtra();
