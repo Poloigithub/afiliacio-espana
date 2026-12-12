@@ -132,6 +132,7 @@
     { etq: "OCDE 12,5 % sobre 2025", v: K.ocde_2025_miembros_si_12_5, color: "#2a78d6", tip: "<b>Si la tasa siguiera en 12,5 %</b><br>× 18,94 M asalariados de 2025 = " + M(K.ocde_2025_miembros_si_12_5) },
     { etq: "Estimación propia, en activo", v: (K.total_estimado_ocupados_central[0] + K.total_estimado_ocupados_central[1]) / 2, color: C.colorNivel("Est."), tip: "<b>80 % del total estimado</b><br>" + M(K.total_estimado_ocupados_central[0]) + " – " + M(K.total_estimado_ocupados_central[1]) },
     { etq: "Estimación propia, total", v: tot, color: C.colorNivel("Est."), tip: "<b>Total estimado con pensionistas y parados</b><br>" + M(K.total_estimado[0]) + " – " + M(K.total_estimado[1]) },
+    { etq: "Público 2024: total 2023", v: 3000000, color: "#9a9892", tip: "<b>'Por encima de los tres millones'</b><br>Público (E. Bayona, 27-01-2024), con datos de las centrales; cuenta también a quien no pagó todo el año" },
     { etq: "Encuesta ISSP (18 %)", v: K.issp_2025_miembros, color: "#9a9892", tip: "<b>18 % declarado en encuesta</b><br>Sobre los asalariados de 2025: " + M(K.issp_2025_miembros) + ". Las encuestas sobrestiman la afiliación." },
   ];
   G.registrar(() => G.barras("g-ocde", items, { fmt: M, margen: 210 }));
@@ -139,6 +140,7 @@
   document.getElementById("l-ocde").innerHTML = `
     <li><b>Sí cuadra.</b> La estimación de afiliados en activo (${M(K.total_estimado_ocupados_central[0])}–${M(K.total_estimado_ocupados_central[1])}) rodea los ${M(K.ocde_2025_miembros_si_12_5)} que saldrían con la tasa de la OCDE aplicada a los asalariados de 2025: una tasa implícita del ${C.n(K.densidad_implicita[0], 1)}-${C.n(K.densidad_implicita[1], 1)} %.</li>
     <li><b>El IRPF lo confirma por abajo.</b> ${n(K.irpf_2024)} declaraciones deducen cuota sindical sin contar País Vasco y Navarra (allí ELA, LAB y CCOO suman más de 210.000) ni a quien no presenta declaración.</li>
+    <li><b>Público (2024) lo corrobora.</b> Con datos facilitados por las centrales, situaba la afiliación total <b>por encima de 3 millones</b> a finales de 2023, y la de los cinco grandes (CCOO, UGT, CSIF, USO y CGT) en 2,44 millones. Las cifras al corriente de esos cinco suman aquí 2,27-2,31 millones: la diferencia, de un 6-7 %, son quienes no pagaron todo el año (CCOO descontaba a 155.000). ELA, LAB y CIG "rondaban los 230.000"; en 2025 suman 240.788.</li>
     <li><b>La encuesta ISSP no.</b> Su 18 % daría ${M(K.issp_2025_miembros)}: en las encuestas la gente declara más afiliación de la real.</li>`;
   document.getElementById("caja-falta").innerHTML = `
     <p><b>¿Cuánta gente faltaría?</b> Depende de qué se compare.</p>
