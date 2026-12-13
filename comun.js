@@ -29,7 +29,7 @@
 
   // menú de páginas
   const PAG = [["index.html", "Resumen"], ["evolucion.html", "Evolución"], ["comunidades.html", "Comunidades"],
-    ["fuentes.html", "Fuentes y calidad"], ["metodologia.html", "Metodología"], ["cambios.html", "Cambios"]];
+    ["fuentes.html", "Fuentes y calidad"], ["metodologia.html", "Metodología"]];
   const actual = location.pathname.split("/").pop() || "index.html";
   const nav = document.createElement("nav");
   nav.className = "paginas";
@@ -44,7 +44,7 @@
     a.className = "autor";
     a.innerHTML = `Elaborado por <b>@poloi</b> (<a href="https://x.com/polo__i">X / Twitter</a> · ` +
       `<a href="https://bsky.app/profile/poloi.eurosky.social">Bluesky</a> · <a href="https://poloi.substack.com/">Substack</a>) · ` +
-      `<a href="https://github.com/Poloigithub/afiliacio-espana">código de la web</a> · <a href="cambios.html">cambios</a>`;
+      `<a href="https://github.com/Poloigithub/afiliacio-espana">código de la web</a>`;
     pie.prepend(a);
   }
   window.C = C;
