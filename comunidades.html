@@ -54,9 +54,9 @@
 <p class="entradilla">Suma de las cifras declaradas de cada sindicato con dato, frente a los asalariados y al IRPF.</p>
 <div class="tabla-scroll"><table class="datos" id="t-varios"><thead><tr><th class="izq">Territorio</th><th>Suma con dato</th><th>Asalariados 2025</th><th>Tasa bruta</th><th>Tasa en activo (80 %)</th><th>IRPF 2024</th><th class="izq">Qué falta</th></tr></thead><tbody></tbody></table></div>
 <ul class="claves">
-  <li><b>Catalunya</b>: la suma (350.981) supera en un 15 % las declaraciones con cuota (305.266), la misma proporción que en el conjunto de España. Cuadra.</li>
-  <li><b>Galicia</b>: CIG y CCOO suman 131.700, y en el IRPF hay 153.966 declaraciones. Solo quedarían unas 22.000 para UGT, CSIF y el resto, cuando UGT tiene más delegados que CCOO en Galicia. O la CIG cuenta a mucha gente que no deduce (pensionistas, parados), o su "más de 86.000" es alto.</li>
-  <li><b>Euskadi y Navarra</b>: solo con ELA, LAB y CCOO ya se llega al 18,7 % de los asalariados, la tasa más alta de España, sin contar UGT ni ESK.</li>
+  <li><b>Catalunya</b>: la suma (<span data-k="cat_suma">350.981</span>) supera en un <span data-k="cat_suma_irpf">15</span> % las declaraciones con cuota (<span data-k="cat_irpf_24">305.266</span>), la misma proporción que en el conjunto de España. Cuadra.</li>
+  <li><b>Galicia</b>: CIG y CCOO suman <span data-k="gal_suma">131.700</span>, y en el IRPF hay <span data-k="gal_irpf">153.966</span> declaraciones. Solo quedarían unas <span data-k="gal_resto">22.000</span> para UGT, CSIF y el resto, cuando UGT tiene más delegados que CCOO en Galicia. O la CIG cuenta a mucha gente que no deduce (pensionistas, parados), o su "más de 86.000" es alto.</li>
+  <li><b>Euskadi y Navarra</b>: solo con ELA, LAB y CCOO ya se llega al <span data-k="eus_dens">18,7</span> % de los asalariados, la tasa más alta de España, sin contar UGT ni ESK.</li>
 </ul>
 </section>
 
@@ -65,12 +65,12 @@
 <p class="entradilla">Es la comunidad con más datos: afiliación de siete sindicatos, su variación en cinco años (prensa, octubre de 2026, con datos de los sindicatos) y los delegados de 2025 (Memòria de CCOO de Catalunya). Asalariados de Catalunya: <span id="cat-asal"></span>.</p>
 <div class="grafico" id="g-cat"></div>
 <div class="tabla-scroll"><table class="datos ordenable" id="t-cat"><thead><tr><th class="izq">Sindicato</th><th>Afiliados (último dato)</th><th>% afiliación</th><th>Delegados 2025</th><th>% delegados</th><th>Afiliados por delegado</th><th>Afiliación 5 años</th><th>Asalariados</th><th>Tasa</th></tr></thead><tbody></tbody></table></div>
-<p class="nota">Los porcentajes de afiliación se calculan sobre la suma de los siete sindicatos con dato (350.981). Los de delegados, sobre los 63.751 de la Memòria de CCOO de Catalunya 2025, que incluyen a sindicatos sin cifra de afiliación (IAC, CSIF y otros). Los valores de 2020 se deducen de la variación que da la prensa (nivel D): sirven para el sentido del cambio, no como cifra exacta. Metges de Catalunya compara 2021 con 2025.</p>
+<p class="nota">Los porcentajes de afiliación se calculan sobre la suma de los siete sindicatos con dato (<span data-k="cat_suma">350.981</span>). Los de delegados, sobre los <span data-k="cat_deleg">63.751</span> de la Memòria de CCOO de Catalunya 2025, que incluyen a sindicatos sin cifra de afiliación (IAC, CSIF y otros). Los valores de 2020 se deducen de la variación que da la prensa (nivel D): sirven para el sentido del cambio, no como cifra exacta. Metges de Catalunya compara 2021 con 2025.</p>
 <ul class="claves">
-  <li><b>CCOO y UGT se estancan</b> (−0,9 % y +0,1 % en cinco años) mientras los asalariados suben un 19,7 % (un 15 % incluso tomando 2019, antes de la pandemia): su tasa cae alrededor de un 17 %. Siguen teniendo el 76 % de la afiliación con dato y el 78 % de los delegados.</li>
-  <li><b>CGT es la que más crece</b> (+40 %; su tasa sube un 17 %) y la tercera en afiliación (29.200 en diciembre de 2026, según una fuente interna), pero solo la cuarta en delegados: tiene 12,6 afiliados por delegado, el doble que CCOO (5,8) o UGT (5,0). Afilia más de lo que se traduce en representación.</li>
-  <li><b>Intersindical y Metges</b> también ganan peso (+34 % cada una). USOC crece (+9 %), pero menos que el empleo.</li>
-  <li><b>El IRPF crece más que la suma.</b> Las declaraciones con cuota en Catalunya pasan de <span id="cat-irpf"></span> (+15 %); la suma de CCOO, UGT, CGT, USOC e Intersindical, solo un 3 %. El resto del aumento debe estar en sindicatos sin cifra (IAC, CSIF, profesionales) o en cifras sindicales que no se actualizan.</li>
+  <li><b>CCOO y UGT se estancan</b> (<span data-k="cat_ccoo_var">−0,9</span> % y <span data-k="cat_ugt_var">+0,1</span> % en cinco años) mientras los asalariados suben un <span data-k="cat_asal_var">19,7</span> % (un 15 % incluso tomando 2019, antes de la pandemia): su tasa cae alrededor de un <span data-k="cat_ccoo_ugt_dens">17</span> %. Siguen teniendo el <span data-k="cat_ccoo_ugt_afil">76</span> % de la afiliación con dato y el <span data-k="cat_ccoo_ugt_deleg">78</span> % de los delegados.</li>
+  <li><b>CGT es la que más crece</b> (+<span data-k="cat_cgt_var">40</span> %; su tasa sube un <span data-k="cat_cgt_dens">17</span> %) y la tercera en afiliación (<span data-k="cat_cgt">29.200</span> en diciembre de 2026, según una fuente interna), pero solo la cuarta en delegados: tiene <span data-k="cat_cgt_apd">12,6</span> afiliados por delegado, el doble que CCOO (<span data-k="cat_ccoo_apd">5,8</span>) o UGT (<span data-k="cat_ugt_apd">5,0</span>). Afilia más de lo que se traduce en representación.</li>
+  <li><b>Intersindical y Metges</b> también ganan peso (+<span data-k="cat_inter_var">34</span> % cada una). USOC crece (+<span data-k="cat_usoc_var">9</span> %), pero menos que el empleo.</li>
+  <li><b>El IRPF crece más que la suma.</b> Las declaraciones con cuota en Catalunya pasan de <span id="cat-irpf"></span>; la suma de CCOO, UGT, CGT, USOC e Intersindical, solo un <span data-k="cat_5_var">3</span> %. El resto del aumento debe estar en sindicatos sin cifra (IAC, CSIF, profesionales) o en cifras sindicales que no se actualizan.</li>
 </ul>
 </section>
 
@@ -114,7 +114,7 @@
 
   const K = D.catalunya;
   document.getElementById("cat-asal").textContent = `${C.mill(K.asal_2020)} en 2020 y ${C.mill(K.asal_2025)} en 2025 (EPA, media anual)`;
-  document.getElementById("cat-irpf").textContent = `${n(K.irpf_2020)} (2020) a ${n(K.irpf_2024)} (2024), con los asalariados un 17,6 % arriba`;
+  document.getElementById("cat-irpf").textContent = `${n(K.irpf_2020)} (2020) a ${n(K.irpf_2024)} (2024), un ${C.n((K.irpf_2024 / K.irpf_2020 - 1) * 100, 0)} % más, mientras los asalariados suben un ${C.n((K.asal_2024 / K.asal_2020 - 1) * 100, 1)} %`;
   const kc = K.sindicatos.filter((r) => r.var_sindicato != null).sort((a, b) => b.var_densidad - a.var_densidad);
   G.registrar(() => G.pares("g-cat", kc.map((r) => ({ etq: r.sindicato, a: r.var_asalariados, b: r.var_sindicato,
     tip: `<b>${r.sindicato}</b><br>${r.desde}-2025: ${n(r.v0)} → ${n(r.v1)} (${C.signo(r.var_sindicato)})<br>Asalariados ${C.signo(r.var_asalariados)}<br>Tasa <b>${C.signo(r.var_densidad)}</b>` })),

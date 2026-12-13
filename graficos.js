@@ -40,6 +40,18 @@
     e.textContent = t;
     return e;
   }
+  // etiqueta que no cabe (pantallas estrechas): primero letra más pequeña, después se corta con "…"
+  function ajustar(t, max) {
+    if (!(max > 0) || t.getComputedTextLength() <= max) return t;
+    const entero = t.textContent;
+    t.style.fontSize = "10px";
+    if (t.getComputedTextLength() > max) {
+      let s = entero;
+      while (s.length > 4 && t.getComputedTextLength() > max) { s = s.slice(0, -1); t.textContent = s.trimEnd() + "…"; }
+    }
+    el("title", {}, t).textContent = entero;
+    return t;
+  }
   const ancho = (id) => Math.max(document.getElementById(id).clientWidth || 720, 320);
   function lienzo(id, w, h) {
     const c = document.getElementById(id);
@@ -136,7 +148,7 @@
     }
     items.forEach((d, i) => {
       const y = m.t + i * fila;
-      texto(svg, m.l - 8, y + fila / 2 + 4, d.etq, { "text-anchor": "end" });
+      ajustar(texto(svg, m.l - 8, y + fila / 2 + 4, d.etq, { "text-anchor": "end" }), m.l - 10);
       const w = Math.max(X(d.v) - m.l, 1);
       el("rect", { x: m.l, y: y + 4, width: w, height: fila - 8, rx: 3,
         fill: d.color || (d.resalta ? color(1) : color(0)) }, svg);
@@ -358,7 +370,7 @@
     if (o.ref != null) el("line", { x1: X(o.ref), x2: X(o.ref), y1: m.t, y2: H - m.b, class: "eje", "stroke-dasharray": "4 3" }, svg);
     items.forEach((d, i) => {
       const y = m.t + i * fila + fila / 2;
-      texto(svg, m.l - 8, y + 4, d.etq, { "text-anchor": "end", style: d.resalta ? "font-weight:600;fill:var(--texto)" : "" });
+      ajustar(texto(svg, m.l - 8, y + 4, d.etq, { "text-anchor": "end", style: d.resalta ? "font-weight:600;fill:var(--texto)" : "" }), m.l - 10);
       if (d.a != null && d.b != null) el("line", { x1: X(d.a), x2: X(d.b), y1: y, y2: y, stroke: css("--linea"), "stroke-width": 3 }, svg);
       if (d.a != null) el("circle", { cx: X(d.a), cy: y, r: 5.5, fill: color(0), stroke: css("--fondo"), "stroke-width": 2 }, svg);
       if (d.b != null) el("circle", { cx: X(d.b), cy: y, r: 5.5, fill: color(1), stroke: css("--fondo"), "stroke-width": 2 }, svg);

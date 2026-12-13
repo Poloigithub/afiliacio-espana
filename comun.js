@@ -29,12 +29,23 @@
 
   // menú de páginas
   const PAG = [["index.html", "Resumen"], ["evolucion.html", "Evolución"], ["comunidades.html", "Comunidades"],
-    ["fuentes.html", "Fuentes y calidad"], ["metodologia.html", "Metodología"]];
+    ["fuentes.html", "Fuentes y calidad"], ["metodologia.html", "Metodología"], ["cambios.html", "Cambios"]];
   const actual = location.pathname.split("/").pop() || "index.html";
   const nav = document.createElement("nav");
   nav.className = "paginas";
   nav.innerHTML = `<a class="marca" href="index.html">Afiliación sindical en España</a>` +
     PAG.map(([h, t]) => `<a href="${h}"${h === actual ? ' aria-current="page"' : ""}>${t}</a>`).join("");
   document.body.prepend(nav);
+
+  // autoría y redes, al pie de todas las páginas
+  const pie = document.querySelector("footer");
+  if (pie && !pie.querySelector(".autor")) {
+    const a = document.createElement("div");
+    a.className = "autor";
+    a.innerHTML = `Elaborado por <b>@poloi</b> (<a href="https://x.com/polo__i">X / Twitter</a> · ` +
+      `<a href="https://bsky.app/profile/poloi.eurosky.social">Bluesky</a> · <a href="https://poloi.substack.com/">Substack</a>) · ` +
+      `<a href="https://github.com/Poloigithub/afiliacio-espana">código de la web</a> · <a href="cambios.html">cambios</a>`;
+    pie.prepend(a);
+  }
   window.C = C;
 })();
