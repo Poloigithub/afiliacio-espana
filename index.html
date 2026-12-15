@@ -11,10 +11,10 @@
 <body>
 <nav class="indice">
   <a href="#cuantos">1 Cuántos</a><a href="#clasificacion">2 Por sindicato</a><a href="#verificado">3 Lo verificado</a>
-  <a href="#ocde">4 ¿Cuadra con la OCDE?</a><a href="#tendencia">5 Tendencia</a><a class="destacado" href="#conclusiones">Conclusiones</a>
+  <a href="#ocde">4 ¿Cuadra con la OCDE?</a><a href="#tendencia">5 Tendencia</a><a href="#delegados">6 Delegados</a><a class="destacado" href="#conclusiones">Conclusiones</a>
 </nav>
 <main>
-<p class="cabecera">Elaborado por <b>@poloi</b> (<a href="https://x.com/polo__i">X / Twitter</a> · <a href="https://bsky.app/profile/poloi.eurosky.social">Bluesky</a> · <a href="https://poloi.substack.com/">Substack</a>) · usando Claude Opus 5.5 · 12 de diciembre de 2026, actualizado el 13 de diciembre · <a href="https://github.com/Poloigithub/afiliacio-espana">código de la web</a></p>
+<p class="cabecera">Elaborado por <b>@poloi</b> (<a href="https://x.com/polo__i">X / Twitter</a> · <a href="https://bsky.app/profile/poloi.eurosky.social">Bluesky</a> · <a href="https://poloi.substack.com/">Substack</a>) · usando Claude Opus 5.5 · 12 de diciembre de 2026, actualizado el 15 de diciembre · <a href="https://github.com/Poloigithub/afiliacio-espana">código de la web</a></p>
 <h1>¿Cuántas personas están afiliadas a un sindicato en España?</h1>
 <p>No existe un registro oficial de afiliados: casi todas las cifras las dan los propios sindicatos, en congresos, memorias, notas o entrevistas. Esta web reúne <b id="n-cifras">112</b> cifras, les pone una <b>nota de calidad</b> según de dónde salen, qué miden, de qué año son y si cuadran con otras fuentes, y las contrasta con tres medidas independientes: la <b>tasa de afiliación de la OCDE</b>, las <b>declaraciones del IRPF</b> que deducen cuota sindical y los <b>asalariados de la EPA</b>.</p>
 
@@ -82,6 +82,18 @@
 <p class="nota">Detalle, series y gráfico de la OCDE en <a href="evolucion.html">Evolución</a>.</p>
 </section>
 
+<section id="delegados">
+<h2><span class="num">6</span>Delegados: la otra medida</h2>
+<p class="entradilla">Los delegados elegidos en las elecciones sindicales son la única cifra oficial por sindicato. La Dirección General de Trabajo los ha dado por primera vez sindicato a sindicato (vía Portal de Transparencia, publicados por El País): <b id="d-total"></b> delegados a 30 de septiembre de 2026, repartidos entre más de 650 candidaturas. Si se divide la afiliación que declara cada sindicato entre sus delegados, se ve qué cifras encajan con su implantación real.</p>
+<p class="titulo-graf">Afiliados declarados por cada delegado</p>
+<div class="grafico" id="g-apd"></div>
+<p class="nota">Barra: centro del rango de afiliación; línea discontinua: CCOO, la única cifra verificada por dentro. Color: nivel de calidad de la cifra de afiliación. Pasa por encima para ver el rango.</p>
+<div class="tabla-scroll"><table class="datos ordenable" id="t-apd"><thead><tr><th class="izq">Sindicato</th><th>Delegados 2026</th><th>% delegados</th><th>Afiliados declarados</th><th>Afiliados por delegado</th><th>Afiliados con el ritmo de CCOO</th></tr></thead><tbody></tbody></table></div>
+<h3>Lectura</h3>
+<ul class="claves" id="l-deleg"></ul>
+<p class="nota">Datos: <a href="datos/delegados_dgt_2026_estatal.csv">delegados por sindicato (CSV)</a> y <a href="datos/delegados_dgt_2026_ccaa.csv">por comunidad (CSV)</a>. El reparto por comunidades, en <a href="comunidades.html#delegados">Comunidades</a>.</p>
+</section>
+
 <section id="conclusiones">
 <h2>Conclusiones</h2>
 <ul class="conclusiones">
@@ -89,6 +101,7 @@
   <li><b>Pero la mitad no está verificada.</b> Con datos A y B solo se llega a <span data-k="ab_min">1,44</span> M. Faltan entre <span data-k="falta_min_1">1,3</span> y <span data-k="falta_max_1">1,7</span> millones que la OCDE y el IRPF dicen que existen y que hoy solo respaldan cifras de prensa (UGT, CSIF, SATSE) o redondas (CGT).</li>
   <li><b>La afiliación crece en números absolutos, la tasa baja.</b> Desde 2013 las declaraciones con cuota sindical suben un <span data-k="irpf_var_13_24">23</span> %, pero los asalariados un <span data-k="asal_var_13_24">31</span> %. El número de afiliados implícito en la OCDE está casi plano (<span data-k="ocde_miembros_13">2,27</span> M en 2013, <span data-k="ocde_miembros_23">2,25</span> M en 2023).</li>
   <li><b>Lo que sube.</b> CSIF (sector público), CIG, LAB y, sobre todo, CGT en Catalunya (+<span data-k="cgtcat_var">83</span> % en <span data-k="cgtcat_anios">11</span> años) crecen más que el empleo. CCOO y UGT pierden peso.</li>
+  <li><b>Los delegados lo confirman en lo grande.</b> UGT, USO, Fetico, ELA, LAB y CGT declaran entre 7 y 11 afiliados por delegado, como CCOO. CSIF, la CIG, SATSE y Solidaridad se salen muy por arriba: sus cifras son las más dudosas o su representación está peor recogida.</li>
   <li><b>Para llegar a la media de la OCDE</b> (15,2 % en 2024) harían falta unos <span data-k="falta_media_ocde">500.000</span> afiliados asalariados más.</li>
 </ul>
 </section>
@@ -155,6 +168,26 @@
   G.registrar(() => G.pares("g-crec", cr.map((c) => ({ etq: c.etq.replace(" (suma de prensa)", ""), a: c.var_asalariados, b: c.var_sindicato,
     tip: `<b>${c.etq}</b><br>${c.desde}-${c.hasta}<br>Sindicato: <b>${C.signo(c.var_sindicato)}</b> (${n(c.v0)} → ${n(c.v1)})<br>Asalariados (${c.territorio}): <b>${C.signo(c.var_asalariados)}</b><br>Tasa: <b>${C.signo(c.var_densidad)}</b>${c.nota ? `<br><i>${c.nota}</i>` : ""}` })),
     { nombres: ["Asalariados", "Afiliación"], margen: 240, ref: 0, fmt: (v) => C.signo(v), ejeX: "variación en el periodo (%)" }));
+
+  // 6. delegados
+  const DL = D.delegados;
+  document.getElementById("d-total").textContent = n(DL.total);
+  const col = (k) => C.colorNivel(k);
+  G.registrar(() => G.barras("g-apd", [...DL.apd].sort((a, b) => b.apd - a.apd).map((r) => ({ etq: r.sindicato, v: r.apd, color: col(r.nivel),
+    tip: `<b>${r.sindicato}</b><br>${n(r.delegados)} delegados<br>${r.afiliados_min === r.afiliados_max ? n(r.afiliados_min) : n(r.afiliados_min) + "–" + n(r.afiliados_max)} afiliados (${r.fecha_afiliacion}, nivel ${r.nivel})<br>Afiliados por delegado: <b>${r.apd_min === r.apd_max ? C.n(r.apd, 1) : C.n(r.apd_min, 1) + "–" + C.n(r.apd_max, 1)}</b>` })),
+    { fmt: (v) => C.n(v, 1), margen: 190, ref: DL.apd_ccoo }));
+  const rango = (a, b, d = 0) => a === b ? C.n(a, d) : C.n(a, d) + "–" + C.n(b, d);
+  document.querySelector("#t-apd tbody").innerHTML = DL.apd.map((r) => `<tr><td class="izq">${r.sindicato}</td><td data-v="${r.delegados}">${n(r.delegados)}</td><td data-v="${r.pct_delegados}">${C.pct(r.pct_delegados)}</td>
+    <td data-v="${r.afiliados_max}">${rango(r.afiliados_min, r.afiliados_max)} ${C.badge(r.nivel)}</td><td data-v="${r.apd}"><b>${rango(r.apd_min, r.apd_max, 1)}</b></td><td data-v="${r.a_ritmo_ccoo}">${n(r.a_ritmo_ccoo)}</td></tr>`).join("");
+  C.ordenable(document.getElementById("t-apd"));
+  const A = Object.fromEntries(DL.apd.map((r) => [r.sindicato, r]));
+  const cu = A["CCOO"].pct_delegados + A["UGT"].pct_delegados;
+  document.getElementById("l-deleg").innerHTML = `
+    <li><b>CCOO y UGT tienen el ${C.n(cu, 0)} % de los delegados</b> (${C.n(A["CCOO"].pct_delegados, 1)} % y ${C.n(A["UGT"].pct_delegados, 1)} %). Por afiliación, en la estimación de esta web, rondan el 60 %: el resto de sindicatos tiene algo más de afiliados por delegado.</li>
+    <li><b>La referencia es CCOO: ${C.n(DL.apd_ccoo, 1)} afiliados al corriente por delegado.</b> UGT da ${rango(A["UGT"].apd_min, A["UGT"].apd_max, 1)} (850.000 al corriente o 985.730 declarados), USO ${rango(A["USO"].apd_min, A["USO"].apd_max, 1)}, Fetico ${rango(A["Fetico"].apd_min, A["Fetico"].apd_max, 1)}, ELA ${C.n(A["ELA"].apd, 1)} y LAB ${C.n(A["LAB"].apd, 1)}. Todos en la misma franja: sus cifras son coherentes con su peso en las empresas.</li>
+    <li><b>CGT</b>: con ${n(A["CGT"].delegados)} delegados, 60.000 afiliados serían ${C.n(A["CGT"].apd_min, 1)} por delegado (como CCOO) y 100.000, ${C.n(A["CGT"].apd_max, 1)}. Las dos encajan en la franja del resto de sindicatos, así que los delegados no permiten estrechar el rango.</li>
+    <li><b>Se salen</b>: CSIF (${C.n(A["CSIF"].apd, 1)}), la CIG (${C.n(A["CIG"].apd, 1)}; ya no cuadraba con el IRPF gallego), SATSE (unos ${C.n(A["SATSE (en FSES, con ANPE)"].apd, 0)}: sus delegados aparecen dentro de la federación FSES, con ANPE, que solo tiene ${n(A["SATSE (en FSES, con ANPE)"].delegados)}) y Solidaridad (${C.n(A["Solidaridad (Vox)"].apd, 0)}: con el ritmo de CCOO tendría unos ${n(Math.round(A["Solidaridad (Vox)"].a_ritmo_ccoo / 100) * 100)} afiliados, no 12.000). En los sindicatos de empleo público puede pesar que el cómputo recoja peor las juntas de personal de funcionarios y estatutarios; con estos datos no se puede saber.</li>
+    <li><b>El total, por otro camino.</b> Si todos los sindicatos tuvieran los afiliados por delegado de CCOO, habría <b>${C.mill(DL.total_a_ritmo_ccoo)}</b> de afiliados, sin contar policía, Guardia Civil ni a quien no se presenta a elecciones (CNT). Es un ${C.n((1 - DL.total_a_ritmo_ccoo / D.contraste.total_estimado[0]) * 100, 0)}-${C.n((1 - DL.total_a_ritmo_ccoo / D.contraste.total_estimado[1]) * 100, 0)} % menos que la suma de cifras sindicales (${C.n(D.contraste.total_estimado[0] / 1e6, 2)}-${C.n(D.contraste.total_estimado[1] / 1e6, 2)} M).</li>`;
 })();
 </script>
 </body>

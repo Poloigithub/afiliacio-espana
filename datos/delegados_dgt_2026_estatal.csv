@@ -1,0 +1,658 @@
+posicion,codigo_dgt,sindicato,sigla,delegados,pct
+1,11,CC OO,CCOO,124583,34.8923
+2,14,UGT,UGT,115693,32.4025
+3,04,CSIF,CSIF,14298,4.0045
+4,15,USO,USO,13970,3.9126
+5,820504,Fetico,Fetico,10167,2.8475
+6,16,ELA,ELA,9934,2.7822
+7,01,CGT,CGT,7703,2.1574
+8,820498,FSIE,FSIE,6943,1.9445
+9,99,No Sindicados,No sindicados,6497,1.8196
+10,02,CIG,CIG,5651,1.5827
+11,810038,LAB,LAB,5632,1.5774
+12,17,Federación de Sindicatos de Educación y Sanidad,FSES (ANPE + SATSE),2595,0.7268
+13,39,Valorian,Valorian,2282,0.6391
+14,05,Confederación Intersindical,Confederación Intersindical (STEs),1867,0.5229
+15,821901,Confederación de Sindicatos de Empleados Públicos (antes Federación de Sindicatos de Empleados Públicos),,1580,0.4425
+16,650391,Federación Sindical del Archipiélago Canario,FSAC,1423,0.3985
+17,42,Intersindical-CSC (antes Intersindical- Confederació Sindical de Catalunya Intersindical-CSC),Intersindical-CSC,1058,0.2963
+18,23,"Federación FINE (antes Federación Fuerza, Independencia y Empleo)",,980,0.2745
+19,821768,Sindicato Libre de Transporte,SLT,970,0.2717
+20,06,Intersindical Canaria,Intersindical Canaria,951,0.2663
+21,620211,Organizacion Sindical de Trabajadores de Aragón,OSTA,921,0.2579
+22,700455,Sindicato Independiente,,881,0.2467
+23,821973,Respuesta a los Derechos Sociales,,813,0.2277
+24,690756,Intersindical Alternativa de Cataluña,IAC,600,0.168
+25,610777,"Federacion Andaluza de Sindicatos Profesionales Independientes de Sanidad, Funcion Publica y Educación",,535,0.1498
+26,822062,Unión Médica y Facultativa,,523,0.1465
+27,821820,Sindicato de Comisiones de Base,CO.BAS,489,0.137
+28,730349,Coalición Sindical Independiente de Trabajadores de Madrid (con siglas CSIT Unión Profesional),,467,0.1308
+29,820445,Confederacion Española de Sindicatos Médicos (antes Confederación Estatal de Sindicatos Médicos),CESM,453,0.1269
+30,821806,Sindicato de Trabajadores (antes Sindicato de trabajadores de Repsol),,453,0.1269
+31,821113,Coordinadora Estatal de Trabajadores del Mar - CETM,,373,0.1045
+32,810052,Ezker Sindikalaren Konbergentzia,ESK,361,0.1011
+33,821548,Sindicato Independiente de la Energia,,324,0.0907
+34,10,Confederación Intersindical de Crédito (antes Confederación Intersindical de Cajas),,323,0.0905
+35,821977,Sindicato para la Defensa de la Solidaridad con los Trabajadores de España,Solidaridad (Vox),315,0.0882
+36,90,Coalicion de Sindicatos,,312,0.0874
+37,821995,Federación Independiente Bancaria,,311,0.0871
+38,650347,Sindicato de Empleados Públicos de Canarias,,296,0.0829
+39,690977,ADN Sindical de Seguridad y Servicios de Cataluña,,281,0.0787
+40,821791,Sindicato de Trabajadores de la Administración de Justicia,,270,0.0756
+41,822007,Sindicalistas de Base,,255,0.0714
+42,821762,Alternativa Sindical de Trabajadores de Seguridad Privada,,252,0.0706
+43,700602,***,,218,0.0611
+44,810017,Steilas (Antes: Sindicato de los trabajadores de la enseñanza de Euskadi Sector Privado-Euskadiko Irakaskuntzako Langileen Sindikatoa),Steilas,217,0.0608
+45,03,Confederacion de Cuadros y Profesionales,,215,0.0602
+46,630063,Asociación Sindical Corriente Sindical de Izquierdas,CSI,213,0.0597
+47,822011,Sindicato Colectivo Profesional de Policía Municipal,,207,0.058
+48,821884,Sindicato Independiente de la Agencia Tributaria,,198,0.0555
+49,820588,Sindicato Español de Maquinistas y Ayudantes Ferroviarios,SEMAF,196,0.0549
+50,630204,Sindicatos Asturianos Independientes Federados,,188,0.0527
+51,640158,Sindicato Independiente de Trabajadores de las Islas Baleares (antes Sindicato Independiente de Trabajdores de Emaya (Sitemaya)),,185,0.0518
+52,821787,Alternativa Sindical de Clase (antes Alternativa Sindical de Trabajadores (AST)),,152,0.0426
+53,821939,Sindicato Grupo Independiente de Colaboradores de Decathlon,,151,0.0423
+54,720290,Central Unitaria de Traballadores,CUT,149,0.0417
+55,821958,Sindicato de Trabajadores Unidos,,147,0.0412
+56,821749,Sindicato de Tecnicos del Ministerio de Hacienda (antes Unión Nacional de Funcionarios de Gestión de Hacienda),,141,0.0395
+57,821816,Federación de Asociaciones de Cuerpos Superiores de la Administración Civil del Estado,,138,0.0387
+58,610778,Union Independiente de Trabajadores de Andalucia,,132,0.037
+59,821912,Federación de Sindicatos Autónomos,,131,0.0367
+60,821835,Sindicato de la Elevación,,128,0.0358
+61,820692,Sindicato Libre de Correos y Telecomunicaciones,,127,0.0356
+62,610752,Sindicato Andaluz de Trabajadores y Trabajadoras,SAT,125,0.035
+63,821938,Red Sindical TIC,,123,0.0344
+64,650355,Sindicato Independiente de Trabajadores de Canarias,,122,0.0342
+65,700748,Sindicato de Empleados Públicos de la Comunidad Valenciana,,121,0.0339
+66,821859,Union y Empleo,,121,0.0339
+67,610767,Coordinadora de Trabajadores de Andalucía,,120,0.0336
+68,13,Sindicato Unitario (Confederacion),,116,0.0325
+69,820591,Sindicato Español de Pilotos de Líneas Aéreas,,113,0.0316
+70,630191,Organización de Trabajadores de Enseñanza Concertada de Asturias (antes Organización de Trabajadores de Enseñanza de Asturias),,112,0.0314
+71,822025,Asociación de Trabajadores Independientes de la Distribución de Andalucía,,109,0.0305
+72,821887,Somos Sindicalistas,,99,0.0277
+73,821987,Sindicato Independiente de la Policía Local,,98,0.0274
+74,821999,Organización Sindical de Acción Directa,,98,0.0274
+75,610753,Sindicato Independiente de Policía de Andalucía,,97,0.0272
+76,690962,Sindicat de Policies Locals Cos de Mossos d Esquadra,,94,0.0263
+77,740149,Sindicato de Empleados Públicos,,92,0.0258
+78,821978,Domum Sindicato Social,,92,0.0258
+79,680222,Sindicato Obrero Independiente- Federación de Sindicatos Católicos de Castilla y León (antes Federación de sindic. católicos),,90,0.0252
+80,650382,Movimiento Sindical Canario,,87,0.0244
+81,821111,Coordinadora Obrera Sindical,,87,0.0244
+82,821996,Asociación Profesional de Trabajadores Penitenciarios Tu Abandono Me Puede Matar,,87,0.0244
+83,690905,Sindicat Professional de Seguretat Privada I Serveis Auxiliars,,86,0.0241
+84,610702,Autonomía Obrera,,83,0.0232
+85,740226,Iniciativas Sindicales Agroalimentarias,,82,0.023
+86,690956,Federación Sindical ASPEPC-SPS,,81,0.0227
+87,750056,AFAPNA Sindicato,,81,0.0227
+88,610685,Asociación Plataforma por la Homologación de los Trabajadores de los Centros Concertados en Andalucía,,80,0.0224
+89,821774,Confederación de Seguridad Local y Autonómica (Antes: Confederación de Seguridad Local (CSL)),,79,0.0221
+90,690966,Plataforma de Representació Obrera Unitaria,,74,0.0207
+91,821623,Sindicato de Circulacion Ferroviario,,72,0.0202
+92,821786,Sindicato Ferroviario,,72,0.0202
+93,821822,Confederación de Sindicatos Profesionales Aereos,,70,0.0196
+94,821741,Solidaridad y Unidad de los Trabajadores,,67,0.0188
+95,620227,Movimiento Independiente de Trabajadores,,66,0.0185
+96,730434,Sindicato de Transportes y Comunicaciones de Madrid,,66,0.0185
+97,821308,Sindicato Independiente de Comunicación y Difusión (Antes: Asociación Profesional libre e independ. (APLI)),,64,0.0179
+98,821913,Progreso y Autonomía,,64,0.0179
+99,821832,Asociación Profesional de Profesores de Religion en Centros Estatales,,63,0.0176
+100,821969,Consejo Sindical Obrero,,61,0.0171
+101,630219,Intersindical Asturiana,,60,0.0168
+102,820189,Asociación Sindical Española de Técnicos de Mantenimiento Aeronáuticos,,59,0.0165
+103,821112,Sindicato Unico de Trabajadores Solidaridad Obrera,Solidaridad Obrera,55,0.0154
+104,821767,Sindicato Profesional de Vigilantes,,55,0.0154
+105,740202,Sindicato de Profesionales de la Sanidad en la Region de Murcia,,53,0.0148
+106,820373,Asociacion Sindical de Independientes,,53,0.0148
+107,760156,Ertzainzaren Sindikatu Abertzale Nazionala,,52,0.0146
+108,700814,Asociación Colectivo de Trabajadores Asociados,,51,0.0143
+109,730375,Sindicato de Periodistas de Madrid,,50,0.014
+110,610785,Sindicato Andaluz de Bomberos,,49,0.0137
+111,650392,Sindicato Unificado de Trabajadores,,49,0.0137
+112,821843,Sindicato Independiente de Profesionales Aeronáuticos,,48,0.0134
+113,821829,Asociación de Técnicos y Profesionales del Sector Aeroespacial Español,,45,0.0126
+114,620207,Sindicato Obrero Aragonés- Sendicato d'os Treballadors y Treballadoras d'Aragón,,44,0.0123
+115,650351,Iniciativa Sindical,,44,0.0123
+116,691004,Estatuts de la Unió d'Infermeres de Catalunya,,44,0.0123
+117,88,No Consta,,43,0.012
+118,760136,Ertzainen Nazional Elkartasuna (Sindicato Independiente de la Policía Vasca),,42,0.0118
+119,821982,Unión Sindical Independiente de Conservación,,40,0.0112
+120,821992,Sindicato de Registros de España,,40,0.0112
+121,822001,Unidad Nacional de Trabajadores de Supermercados,,40,0.0112
+122,700813,Sindicato Independiente de Limpieza,,39,0.0109
+123,821825,Coordinadora Estatal del Sector de Handling Aereo,,39,0.0109
+124,610783,Iniciativa Sindical Andaluza,,38,0.0106
+125,610828,Sindicato de Trabajadores de la Universidad de Málaga,,38,0.0106
+126,640143,Sindicato Autonom de Transports de les Illes,,38,0.0106
+127,822070,,,38,0.0106
+128,760057,Sindicato Médico de Euskadi,,37,0.0104
+129,821817,Asociacion Profesional de Funcionarios de Prisiones,,37,0.0104
+130,690902,Sindicato de Trabajadores de Seguridad de Cataluña,,36,0.0101
+131,720321,Sindicato Nacional de Ensino Privado de Galicia,,36,0.0101
+132,821797,Federación de Sindicatos de Periodistas,,36,0.0101
+133,821876,Sindicato de la Coalición Independiente de Trabajadores del Ayuntamiento de Madrid,,36,0.0101
+134,822005,Alternativa Ferroviaria,,36,0.0101
+135,822031,Sindicato Aragonés de Servicios,,36,0.0101
+136,821975,Sindicato Frente de Obreros en Lucha,,35,0.0098
+137,821842,Unión de Grupos C de Hacienda,,34,0.0095
+138,660150,Sindicato Cántabro de Asalariados del Transporte,,33,0.0092
+139,770020,Sindicato de Trabajadores de la Administración Riojana (Antes: Sind. Trabaj de la Administ. Pública de la Rioja),,33,0.0092
+140,610784,Asociación Sindicalismo en Diputación,,32,0.009
+141,610821,Sindicato de Apoyo Mutuo,,32,0.009
+142,610833,Nueva Acción Sindical,,32,0.009
+143,670224,Unión de Sindicatos Independientes de Castilla - la Mancha,,32,0.009
+144,720293,Union Sindical de Traballadores de Galicia (antes Unión Sindical de Trabajadores de Galicia),,32,0.009
+145,820617,Sindicato Independiente de Tripulantes de Cabina de Pasajeros de Lineas Aereas,,32,0.009
+146,820555,Sindicato Autonomo de Trabajadores del Banco de España,,31,0.0087
+147,821897,Colectivo Independiente de Trabajadores de Prevencion y Salud,,31,0.0087
+148,610830,Asociación sindical docente ASADIÁN,,30,0.0084
+149,660151,Sindicato Independiente de Empleados Públicos y Privados,,30,0.0084
+150,821404,Comisión de Trabajadores Asamblearios,,30,0.0084
+151,822057,Asociación Independiente Ecosistema SAP,,30,0.0084
+152,820448,Confederación Independiente de Trabajadores,,29,0.0081
+153,821919,Trabajadores Independientes de Repsol,,29,0.0081
+154,822033,Unión Independiente de Trabajadores,,29,0.0081
+155,720307,Sindicato de Trabajadores de la Limpieza,,28,0.0078
+156,821844,Asociación Sindical Justicia y Progreso,,27,0.0076
+157,620002,Asociacion de Tecnicos en Informatica,,26,0.0073
+158,690729,Sindicato Independiente Profesional de Vigilancia y Servicios de Catalunya,,26,0.0073
+159,730430,pp AMYTS-SAE y TS Mad-Sie TESSCAM (Federación),,26,0.0073
+160,610839,Red Sindical Universitaria de Andalucia,,24,0.0067
+161,640164,Asociación de Conductores de Autocares de Mallorca,,24,0.0067
+162,610769,Sindicato de Periodistas de Andalucía,,23,0.0064
+163,610804,Sindicato Grupo de Trabajadores,,23,0.0064
+164,700802,Sanidad Privada Nisa,,23,0.0064
+165,720331,Grupo de Trabajadores de Coren Ourense,,23,0.0064
+166,730400,Sindicato de Trabajadores de Universidad de Madrid,,23,0.0064
+167,750080,Asociación Sindical Solidari,,23,0.0064
+168,821917,Sindicato Libre de Trabajadores Aéreos,,23,0.0064
+169,821979,Sindicato Independiente de Docentes (Antes: Sindicato independiente de docentes interinos),,23,0.0064
+170,610690,Asociacion Sindical Independiente de Profesionales de Emasesa,,22,0.0062
+171,610806,Sindicato Andaluz de Profesionales de Ayuda a Domicilio,,22,0.0062
+172,610820,Sindicato de Trabajadores Unidos,,22,0.0062
+173,650376,Sindicato Iniciativa Sindical de Trabajadores,,22,0.0062
+174,680470,Sindicato Profesional de Policias Municipales Castilla y León,,22,0.0062
+175,760173,Interinok_Taldea,,22,0.0062
+176,822006,Fuerza Independiente y Sindical de Trabajadores,,22,0.0062
+177,822032,Federación de Farmacéuticos No Empresarios,,22,0.0062
+178,660149,Trabajadores Unidos,,21,0.0059
+179,720218,Sindicato Independiente de Trabajadores de Citroen,,21,0.0059
+180,821931,Unión Sindical Trabajadores del Puerto,,21,0.0059
+181,822067,pp Sindicato Define,,21,0.0059
+182,25,Confederacion Española de Sindicatos Independientes,,20,0.0056
+183,610788,Sindicato Independiente de Trabajadores del Ayuntamiento de Ronda,,20,0.0056
+184,670216,Sindicato Independiente de Bomberos Forestales de Castilla- la Mancha,,20,0.0056
+185,690778,Associaio de Mestres de Religio de Catalunya,,20,0.0056
+186,730395,Sindicato de Trabajadores de Seguridad y Servicios,,20,0.0056
+187,740214,Asociacion de Trabajadores de la Region de Murcia,,20,0.0056
+188,760157,Euskal Polizien Elkartasuna,,20,0.0056
+189,821874,Pixkanaka Kaxkari Asociación de Empleados de Banca y Ahorro,,20,0.0056
+190,650378,Sindicato Unificado de Guaguas,,19,0.0053
+191,750091,Lankide,,19,0.0053
+192,821893,Central Sindical Obrera Independiente,,19,0.0053
+193,821905,"Unión Obrera Balear, Sindicato Independiente de Ámbito Estatal",,19,0.0053
+194,821935,Asociación Laboral de Empleados (Antes: Asociación laboral de empleados de BBK),,19,0.0053
+195,610813,Innovación Sindical,,18,0.005
+196,650373,Asociacion Sindical Autonoma de Canarias,,18,0.005
+197,660050,Asociacion Sindical Profesional de Medicos Titulares de Cantabria,,18,0.005
+198,690935,Plataforma Sindical Unitaria de Empleados Publicos del Ayuntamiento de Badalona,,18,0.005
+199,690944,Federación de Asocciaciones Profesionales de Enfermaros/RAS de Cataluña,,18,0.005
+200,730323,Plataforma Sindical EMT,,18,0.005
+201,730341,"Sindicato Libre de Correos, Telecomunicacion y Caja Postal de Ahorros de Madrid",,18,0.005
+202,730431,Sector Profesional RSU Madrid,,18,0.005
+203,821871,Sindicato Libre de Seguridad,,18,0.005
+204,821881,Alternativa 51,,18,0.005
+205,690994,Col-Lectiu de Treballadors de Tractament de Residus,,17,0.0048
+206,691019,Alternativa Sindical Barcelona de Alternativa de Trabajadores de Seguridad Privada,,17,0.0048
+207,700836,Coordinadora Sindical del Agua,,17,0.0048
+208,821760,Sindicato de Trabajadores de Seguridad,,17,0.0048
+209,821920,Cooperación Sindical,,17,0.0048
+210,21,Confederacion Nacional de Union Nacional de Trabajadores,,16,0.0045
+211,630214,Sindicato Astur Independiente,,16,0.0045
+212,670223,Contigo Sí,,16,0.0045
+213,680464,Organización Permanente de Trabajadores Asalariados Sorianos,,16,0.0045
+214,760052,Sindicato Autonomo Trabajadores,,16,0.0045
+215,821882,Movimiento Asambleario de Trabajadoras y Trabajadores de la Sanidad (Antes: Movimiento Asambleario de Trabajadores de Sanidad),,16,0.0045
+216,650383,Asamblea de Trabajadores de Canarias,,15,0.0042
+217,660135,Agrupacion de Trabajadores Independientes,,15,0.0042
+218,690581,Union Libre de Trabajadores,,15,0.0042
+219,690998,Som Sindicalistes Catalunya,,15,0.0042
+220,700506,Sindicato Libre de Correos y Telecomunicaciones y Caja Postal de Ahorros. Personal Funcionario y Laboral,,15,0.0042
+221,730377,Sindicato Libre de Trabajadores de Madrid,,15,0.0042
+222,821989,Trabajadores Unidos Sindicalmente Independientes,,15,0.0042
+223,610756,Colectivo Sindical de Trabajadores Andaluces,,14,0.0039
+224,630212,Sindicato de Trabajadores y Trabajadoras del Sector Público de Asturias,,14,0.0039
+225,660086,Sindicato Independiente Trabajadores del Credito,,14,0.0039
+226,690979,Sindicato Independiente y Demócrata de Trabajadores de Cataluña,,14,0.0039
+227,720311,Movemento Alternativo Sindical,,14,0.0039
+228,740200,Candidatura Unitaria de Trabajadores de Ambulancias de la Región de Murcia,,14,0.0039
+229,821116,***,,14,0.0039
+230,650356,Sindicato de Docentes Interinos y Sustitutos de Canarias,,13,0.0036
+231,650394,Sindicato del Transporte de Emergencias Sanitarias,,13,0.0036
+232,690963,Sindicato Independiente de Trabajadores de Ambulancias de Cataluña,,13,0.0036
+233,821338,Plataforma Sindical de Casinos,,13,0.0036
+234,821838,Agrupación Independiente de Trabajadoras y Trabajadores de Alimentación y Bebidas (Antes: Agrupación Indep. de trabaj. de Aliment. y bebidas),,13,0.0036
+235,821850,Sindicato Unión de Trabajadores de Seur-Geopost,,13,0.0036
+236,822004,Unión de Trabajadores Independientes y Libres,,13,0.0036
+237,27,Confederacion General Trabajadores Independientes,,12,0.0034
+238,610029,Confederacion del Sindicato Andaluz de los Trabajadores,,12,0.0034
+239,610782,Sindicato de Bomberos de Cadiz- Chiclana de la Frontera (Cadiz),,12,0.0034
+240,610812,Sindicato de Trabajadores de la Enseñanza Privada de Andalucía,,12,0.0034
+241,610825,"Sindicato de Limpiezas, Mantenimiento Urbano y Medio Ambiente de Malaga y Provincia",,12,0.0034
+242,610843,Agrupación Sindical de Trabajadores Unidos de Andalucía,,12,0.0034
+243,620196,Intersindical de Aragón,,12,0.0034
+244,680474,Sindicato de Profesionales del Transporte y Emergencias Sanitarias,,12,0.0034
+245,690893,Sindicato de Policia de Cataluña,,12,0.0034
+246,690921,Sindicato Administración Local Trabajadores y Trabajadoras,,12,0.0034
+247,690936,Grupo Independiente Siderometalurgico,,12,0.0034
+248,700834,Simap Federación Sindical,,12,0.0034
+249,760161,Euskadiko Segurtasun Administrazio Laguntza Zerbit,,12,0.0034
+250,810051,Sindicato Independiente de Transportes,,12,0.0034
+251,820408,Sindicato Independiente Vigilantes Jurados y Empleados Seguro,,12,0.0034
+252,821788,Sindicato Nueva Plataforma,,12,0.0034
+253,821889,Agrupación Grupo Directivo,,12,0.0034
+254,821957,Agrupación Independiente de Profesionales de Caser,,12,0.0034
+255,821998,Sindicato Independiente Profesional de Correos y Telegráfos,,12,0.0034
+256,822015,Unión para Todos,,12,0.0034
+257,822023,ExpresaT,,12,0.0034
+258,660148,Sindicato Maysa,,11,0.0031
+259,700828,Sindicato Asambleario de Trabajadoras y Trabajadores de Universidades y Centros de Investigación,,11,0.0031
+260,821864,Unión Sindical Independiente de Trabajadores Empleados Públicos,,11,0.0031
+261,822013,Sindicato de Trabajadores Organizados Profesionalmente,,11,0.0031
+262,822036,Sindicato Unido de Trabajadores,,11,0.0031
+263,610728,Sindicato de Trabajadores de la Administración Local,,10,0.0028
+264,610743,Sindicato de la Universidad de Sevilla,,10,0.0028
+265,610837,Sindicato de Profesores Asociados de Andalucía,,10,0.0028
+266,620187,Colectivo Unitario de Trabajadores,,10,0.0028
+267,620231,Sindicato Trabajadores Ayuntamiento Zaragoza,,10,0.0028
+268,640105,Sindicato Independiente de Baleares,,10,0.0028
+269,650381,Alternativa Sindical Obrera Canaria,,10,0.0028
+270,650396,Auna Canarias,,10,0.0028
+271,700800,Sindicato Intercomarcal de Trabajadores de Castellón (Antes: Sindicato Intercomarcal de Trabajadores),,10,0.0028
+272,720309,Sindicato Independiente y Profesional de Profesores de Religion de Galicia,,10,0.0028
+273,730217,Sindicato Independiente de Trabajadores del Canal de Isabel Ii,,10,0.0028
+274,730416,Progreso Sindical de Profesionales de Seguridad Privada en Madrid,,10,0.0028
+275,730437,Grupo Sindical Independiente Sistemas de Pago,,10,0.0028
+276,740223,Unión de Plataformas de la Limpieza,,10,0.0028
+277,760169,Sindicato Colectivo Unitario de Trabajadores-CUT Sind. Limpiezas,,10,0.0028
+278,821937,Sindicato Seguridad Privada y Servicios Afines (Antes: Sindicato Seguridad Privada),,10,0.0028
+279,822047,"Sindicato Nacional Independiente de Seguridad Privada , Auxiliares de Servicios y Limpieza",,10,0.0028
+280,822056,Unión Asamblearia de Tripulantes de Cabina de Pasajeros,,10,0.0028
+281,610795,Sindicato de Vigilantes de Seguridad y Servicios Andaluz,,9,0.0025
+282,610800,Sindicato Independiente de Trabajadores del Ayuntamiento de Granada,,9,0.0025
+283,610822,Sindicato de Contratas y Servicios Públicos de Cadiz,,9,0.0025
+284,650393,Convergencia Sindical Veterinaria de las Palmas,,9,0.0025
+285,670215,Sindicato de Medicos de Asistencia Publica de Castilla-la Mancha,,9,0.0025
+286,670226,Sindicato de Bomberos de Toledo,,9,0.0025
+287,690804,Associacio Sindical de Treballadors d Ensenyament Municipal,,9,0.0025
+288,690953,Organización de Trabajadores y Trabajadoras de Empresas Portuarias de Tarragona,,9,0.0025
+289,690990,Sindicat Autonom de Funcionaris de la Administracio Local de Catalunya,,9,0.0025
+290,720310,Sindicato Independiente de Trabajadores de Frigolouro,,9,0.0025
+291,730398,Sindicato Independiente de Limpieza de Metro,,9,0.0025
+292,730406,Grupo de Trabajadores Solidarios,,9,0.0025
+293,750093,Sindicato de Trabajadoras y Trabajadores del Ayuntamiento del Valle de Egüés / Eguesibarko Udaleko Langileak,,9,0.0025
+294,750099,Asociación por la Dignidad del Profesorado Asociado y Sustituto- Irakasle Elkartuen Eta Ordezkoen Duintasunaren Aldeko Elkartea,,9,0.0025
+295,760158,Sindicato de Trabajadores de Aceralava-Tubacex,,9,0.0025
+296,820131,Asociacion Sindical Independiente de Ciudadanos,,9,0.0025
+297,820413,Sindicato Independiente del Grupo de Empresas Servier España,,9,0.0025
+298,821327,Sindicato de Tripulantes Auxiliares de Vuelo de Lineas Aereas,,9,0.0025
+299,821369,Union Sindical de Controladores Aereos,,9,0.0025
+300,821946,Sindicato Nacional de Trabajadores Temporales de la Administración,,9,0.0025
+301,822022,Confederación de Seguridad Local de Aragón,,9,0.0025
+302,822028,Asociación de Trabajadores y Trabajadoras de la Industria Musical,,9,0.0025
+303,822046,Formación Obrera Representante de los Trabajadores,,9,0.0025
+304,822066,Sindicato Reformista de Trabajadores,,9,0.0025
+305,100018,***,,8,0.0022
+306,610526,Asociacion Trabajadores Independientes,,8,0.0022
+307,610704,Sindicato Independiente de la Policia Local de Jerez de la Frontera,,8,0.0022
+308,610725,Organización Sindical de Trabajadores Fuengirola,,8,0.0022
+309,610796,Sindicato Andaluz Integral de Servicios,,8,0.0022
+310,610834,Asociacion Trabajadores del Acero,,8,0.0022
+311,610840,Sindicado Kellys Andalucia,,8,0.0022
+312,640165,"Sindicat Independent, Autònom I Unitari",,8,0.0022
+313,650280,Sindicato Independiente Canario de la Sanidad,,8,0.0022
+314,650344,Sindicato de Trabajadores de las Administraciones Publicas,,8,0.0022
+315,650361,Sindicato de Comisiones de Base de Canarias,,8,0.0022
+316,670221,Agrupación de Funcionarios y Laborales del Ayuntamiento de Talavera de la Reina,,8,0.0022
+317,690971,Funcio.0 Castelldefels,,8,0.0022
+318,690972,Asociación Profesional de Seguridad y Servicios de Tarragona,,8,0.0022
+319,690999,Som Sanitat,,8,0.0022
+320,691010,Accio Sindical Bages,,8,0.0022
+321,691030,Sindicat amb Tu (Sindicato Contigo),,8,0.0022
+322,700085,Asociación Profesional de Trabajadores de Transportes Urbanos de Valencia (Antes: Asoc. Profes. de Transporte Urbano de Valencia),,8,0.0022
+323,700489,Sindicato Independiente Ferroviario,,8,0.0022
+324,700837,Sindicato de Saneamiento Urbano Alicante,,8,0.0022
+325,730326,Sindicato de Conductores del Metro de Madrid,,8,0.0022
+326,750062,Agrupación Profesional de la Policía Foral de Navarra,,8,0.0022
+327,760063,Sindicato Independiente Transportes y Comunicaciones,,8,0.0022
+328,760159,Ekintza,,8,0.0022
+329,760174,Teknikariok,,8,0.0022
+330,820429,Colectivos Autonomos de Trabajadores de la Industria Naval,,8,0.0022
+331,820457,Union de Trabajadores de Farmacia,,8,0.0022
+332,821823,Sindicato del Salvamento Maritimo,,8,0.0022
+333,821877,Bloque Sindical Unificado de Trabajadores de Bridgestone,,8,0.0022
+334,821924,nn Sindicato Independiente de Trabajadores del Ayuntamiento de Motril,,8,0.0022
+335,821953,Zutik Acción Sindical,,8,0.0022
+336,610681,***,,7,0.002
+337,610808,Docentes por la Pública,,7,0.002
+338,610811,Sindicato Andaluz de Seguridad Privada,,7,0.002
+339,610819,Coordinación Sindical de Trabajadores y Trabajadoras de Andalucía,,7,0.002
+340,610846,Ayuda a Domicilio Accion Sindical,,7,0.002
+341,650397,Sindicato de Gremios Unificados,,7,0.002
+342,680469,Grupo Independiente Sindical,,7,0.002
+343,690486,Associacio Professional de Facultatius de l'Hospital Mutua de Terrassa,,7,0.002
+344,690556,Sindicato Independiente de Transportes,,7,0.002
+345,690957,Juntas Sindicatos de Docentes de Religión de Primeria y Secundaria,,7,0.002
+346,700815,UPV Sindical,,7,0.002
+347,710161,Grupo Independiente de Diputación,,7,0.002
+348,710170,Sindicato Independiente Progresista,,7,0.002
+349,730432,Union de Trabajadores de Madrid Destino,,7,0.002
+350,750074,Agrupación de Trabajadores de Saneamiento Urbano,,7,0.002
+351,750098,Sindicato Grupo Independiente HSJD,,7,0.002
+352,760144,Sección Solidaria de Trabajadores /Iangileen Alkartasun Sindikala,,7,0.002
+353,821606,Accion Sindical Independiente,,7,0.002
+354,821890,Sindicato Nacional de Trabajadores,,7,0.002
+355,821986,Sindicato Independiente de Trabajadores de Bridgestone Hispania,,7,0.002
+356,822010,Sindicato Independiente Alternativo,,7,0.002
+357,610791,Sindicato Aeroportuario Independiente,,6,0.0017
+358,610810,Sindicato de Empleados Publicos de Almeria,,6,0.0017
+359,610842,Sindicato Coordinadora de Trabajadores Independientes,,6,0.0017
+360,610844,Sindicato Independiente Trabajadores/as Empresa Malagueña de Transportes,,6,0.0017
+361,620224,Sindicato Aragonés de Trabajadores del Transporte,,6,0.0017
+362,620226,"Grupo Sindical de los Trabajadores de Mercazaragoza, GS Tramer",,6,0.0017
+363,640163,Asociación Trabajadores de las Administraciones Públicas,,6,0.0017
+364,650341,Colectivo Independiente de Emalsa,,6,0.0017
+365,650375,Alternativa Sindical de Trabajadores de Canarias,,6,0.0017
+366,650380,Unión Sindical de la Policía y Bomberos,,6,0.0017
+367,650389,Sindicato de Trabajadores,,6,0.0017
+368,670227,Unión Profesional del Transporte y Emergencias Sanitarias,,6,0.0017
+369,680465,Sindicato Independiente Vallisoletano del Metal,,6,0.0017
+370,690687,Colectivo Independiente de Metro del Ferrocarril Metropolitano de Barcelona,,6,0.0017
+371,690939,Formacion Alternativa de Medicos y Enfermeras de Cataluña,,6,0.0017
+372,690974,Central de Treballadors Independents,,6,0.0017
+373,690988,Intersindical Sindicato de Trabajadores de Seguridad Privada y Servicios de Catalunya,,6,0.0017
+374,690992,Associacio Sindical Independent de la Guardia Urbana de Lleida,,6,0.0017
+375,691001,Empleades Publiques de l¿Ajuntament,,6,0.0017
+376,720301,Sindicato Independiente de Bomberos de Galicia,,6,0.0017
+377,730233,Sindicato Libre Metro Suburbano,,6,0.0017
+378,730410,Sindicato de Conductores de Autobuses de Madrid,,6,0.0017
+379,730422,Plataforma Sindical Independiente Blas y Cia,,6,0.0017
+380,740216,Sindicato de Trabajadores de Servicios de la Región de Murcia,,6,0.0017
+381,760178,Sindicato de Trabajadores Unidos Álava,,6,0.0017
+382,820656,***,,6,0.0017
+383,821575,Sindicato de Trabajadores de la Marina Mercante,,6,0.0017
+384,821579,Sindicato Independiente en las Administraciones Publicas,,6,0.0017
+385,821851,Sindicato Independiente de Técnicos y Profesionales de las Centrales Nucleares de Almaraz Trillo,,6,0.0017
+386,821861,Sindicato Espacio de Participación Sindical,,6,0.0017
+387,821909,Formación Independiente en Representación de los Trabajadores,,6,0.0017
+388,821926,Federación Española de Cuadros y Técnicos de Sectores Varios,,6,0.0017
+389,821932,Sindicato Independiente de Bomberos Forestales Infoca,,6,0.0017
+390,821954,Sindicato de Interinos de Justicia en Acción,,6,0.0017
+391,822026,Sindicato Cervecero Independiente,,6,0.0017
+392,610809,Sindicato Andaluz de Policía Local,,5,0.0014
+393,620234,Sindicato de los Trabajadores del Alcantarillado de Zaragoza,,5,0.0014
+394,630216,Red de la Clase Trabayadora,,5,0.0014
+395,640160,Union Sindical de Trabajadores de Emaya,,5,0.0014
+396,640162,Alternativa,,5,0.0014
+397,650227,Sindicato de Trabajadores del Mar,,5,0.0014
+398,650339,Organizacion Canaria de Empleados y Servicios Publicos Sindicato Independiente,,5,0.0014
+399,650363,Agrupación de Trabajadores de Global,,5,0.0014
+400,650369,Sindicato de Trabajadores de la Comunidad Autonoma de Canarias,,5,0.0014
+401,660145,Sindicato Cantabro de Asalariados de Servicios,,5,0.0014
+402,670225,Grupo Independiente de Funcionarias y Funcionarios de Cuenca,,5,0.0014
+403,680387,Sindicato Profesional de Policia Local de Castilla y Leon,,5,0.0014
+404,680444,Agrupacion Independiente de Trabajadores del Ayuntamiento de Segovia,,5,0.0014
+405,680468,Sindicato Asambleario de Celadores y Personal de Gestión y Servicios,,5,0.0014
+406,690833,Associacio Professional de Personal amb Llicencia d Operacio de Centrals Nuclears de Catalunya,,5,0.0014
+407,690950,Sindicato de Sanitarios de Cataluña,,5,0.0014
+408,690967,Sindicato de Trabajadores de Limpieza de la Via Pública y Recogida de Residuos,,5,0.0014
+409,690975,Grup Independt de Montblanc,,5,0.0014
+410,690981,Asociación de Vigilantes de Seguridad del Aeropuerto de Barcelona,,5,0.0014
+411,690997,Col-Lectiu de Treballadors del Grup e,,5,0.0014
+412,691003,Sindicat de Mossos d¿Esquadra,,5,0.0014
+413,691016,Representación Obrera Sindical,,5,0.0014
+414,691017,Sindicato Unificado de Vigilantes y Auxiliares,,5,0.0014
+415,691026,Sindicato Independiente de Trabajadores Unidos,,5,0.0014
+416,700804,Coordinadora de Trabajadores del Pais Valenciano,,5,0.0014
+417,700809,Sindicato de Trabajadores de Memora Valencia,,5,0.0014
+418,700818,Sindicato de Estibadores Independiente de la Comunidad Valenciana,,5,0.0014
+419,710181,Asociación Profesional de Técnicos de la Administración Pública en la Comunidad Autónoma de Extremadura,,5,0.0014
+420,720319,Sindicato de Proesionais da Sanidade Galega Pública,,5,0.0014
+421,720328,Sindicato Independiente de Trabajadores de Enor,,5,0.0014
+422,720330,Traballadores Galegos da Universidade,,5,0.0014
+423,740169,Central Unitaria de Trabajadores y Trabajadoras de la Region de Murcia,,5,0.0014
+424,750092,Sindicato Kinto,,5,0.0014
+425,750095,Sindicato Iniciativa Taldea Ekimena Sindikatua,,5,0.0014
+426,760060,Sindicato Independiente Trabajadores Enseñanza,,5,0.0014
+427,760162,Asociación Auxiliares y Empleados de Farmacia de Bizkaia,,5,0.0014
+428,820071,Asociacion de Futbolistas Españoles,,5,0.0014
+429,820961,Union Independiente de Trabajadores de la Seguridad Social,,5,0.0014
+430,821200,"Sindicato de Trabajadores por la Unidad de Petroleos del Norte, s.a.",,5,0.0014
+431,821894,European Better Environment Association,,5,0.0014
+432,821929,Federación Estatal de Sindicatos Veterinarios,,5,0.0014
+433,821934,Alternativa Sindical Aena/Enaire,,5,0.0014
+434,822012,Plataforma Personal Docent Investigador Precariat,,5,0.0014
+435,150002,***,,4,0.0011
+436,610827,Asociación de Técnicos de la Diputación Provincial de Málaga,,4,0.0011
+437,610829,Sindicato del Metal y Servicios de la Provincia de Malaga,,4,0.0011
+438,610835,***,,4,0.0011
+439,610838,Asociación Sindical Independiente de Profesionales del Patrimonio Cultural de Andalucía,,4,0.0011
+440,620065,Sindicato de Trabajadores de Aluminio y Aleaciones (Alumalsa),,4,0.0011
+441,650015,Federacion Sindical Autogestionaria Canaria,,4,0.0011
+442,650352,Movimiento Sindical Canario,,4,0.0011
+443,670040,Asociacion Sindical de Trabajadores Cualificados y No Cualificados de Vicasa Sa,,4,0.0011
+444,670219,Sindicato Independiente de Trabajadores del Ayuntamiento de Manzanares,,4,0.0011
+445,670228,"Sindicato de Médicos, Facultativos Especialistas de Área y Residentes de Castilla-la Mancha",,4,0.0011
+446,690685,Federacio d'Estalvi de Catalunya,,4,0.0011
+447,690689,Colectivo del Personal de Trenes de Catalunya,,4,0.0011
+448,690849,Asociacion Profesional de Emfermeria de San Pau,,4,0.0011
+449,690940,Sindicato Catalan de Tecnicos Superiores Sanitarios,,4,0.0011
+450,690961,Movimiento Alternativo,,4,0.0011
+451,690978,Candidatura de Treballadors de TVC,,4,0.0011
+452,691013,Associacio Professional del Cos Facultatiu de l Hospital de la Santa Creu I Sant Pau,,4,0.0011
+453,691015,Sindicato SAD de Cuidadoras Profesionales Municipales,,4,0.0011
+454,691022,Unió Sindical de les Policies Locals de Catalunya,,4,0.0011
+455,691023,Sindicat Catala de Treballadors Publics,,4,0.0011
+456,700586,"Sindicato Libre de Correos, Telecomunicacion y Caja Postal de Ahorros",,4,0.0011
+457,700830,Agrupació de Funcionaris Ajuntament de Burriana (Antes: Agrupació de funcionaris de Burriana),,4,0.0011
+458,710145,Unión Sindical Independiente de la Comunidad Autónoma Extremeña,,4,0.0011
+459,710159,Asociacion de Policias Locales de Badajoz,,4,0.0011
+460,720316,Organización de Estibadores Portuarios de Vigo,,4,0.0011
+461,720329,Asociación Sindical de Profesionais Técnicos do Espectáculo,,4,0.0011
+462,750096,Talde Sindikatua,,4,0.0011
+463,760131,Asociacion Kurpil,,4,0.0011
+464,760167,Trabajadores Marianistas Langileria,,4,0.0011
+465,760168,Colectivo Independiente de Seguridad Privada de Euskadi,,4,0.0011
+466,780032,Sindicato de la Policia Local de Melilla,,4,0.0011
+467,810050,Behargile Asanblearion Taldeak - Grupo de Trabajadores/as Asamblearios,,4,0.0011
+468,821608,Sindicato de Profesionales Independientes de Medios de Comunicacion y Difusion,,4,0.0011
+469,821783,Asociacion Sindical Trabajadores Unidos,,4,0.0011
+470,821868,Union Profesional de Pilotos de Aerolineas,,4,0.0011
+471,821892,Sindicato Profesional de la Ertzaintza,,4,0.0011
+472,821914,Asociación de Cuadros y Empleados de Entidades de Crédito (Antes: Fed. Española de Cuadros y Prof. de Serv. Financ y Advos. (FECFA)),,4,0.0011
+473,822017,Union Estatal Independiente de Trabajadoras y Trabajadores,,4,0.0011
+474,822029,dd Asociación Sindical Independiente de Maquinistas Ferroviarios,,4,0.0011
+475,822030,Trabajadores en Red de la Paz - Area Norte,,4,0.0011
+476,822044,Grupo Independiente de Trabajadores de Tusuper,,4,0.0011
+477,822045,Grupo Independiente de Empleados de Organon,,4,0.0011
+478,12,Confederacion de Sindicatos Unitarios de Trabajadores,,3,0.0008
+479,200162,***,,3,0.0008
+480,610735,Sindicato Independiente de Empleados Publicos de Andalucia,,3,0.0008
+481,610772,Comisiones de Base de Cordoba,,3,0.0008
+482,610841,Sindicato de Trabajadores de la Administración Local de Motril,,3,0.0008
+483,620240,Asociacion Independiente de Comunicaciones,,3,0.0008
+484,630095,Sindicato Medico Profesional de Asturias,,3,0.0008
+485,630209,Sindicato Unitario de la Estiba Portuaria de Asturias,,3,0.0008
+486,630215,Asociación de Empleados de Corporación Alimentaria Peñasanta,,3,0.0008
+487,630222,Sindicatu Asturianu la Clase Trabayadora,,3,0.0008
+488,640161,Asamblea de Representacion Laboral,,3,0.0008
+489,650359,Colectivo Autonomo de Trabajadores del Transporte,,3,0.0008
+490,650366,Sindicato Independiente de Trabajadores de la ONCE de Canarias,,3,0.0008
+491,660146,Sindicato Independiente de Trabajadores de Aseo de Santander,,3,0.0008
+492,670175,Federacion de Sindicatos Independientes de Enseñanza de Castilla la Mancha,,3,0.0008
+493,680461,Asociación Sindical de Bomberos Profesionales,,3,0.0008
+494,690203,Sindicat de l'Administracio de Catalunya de la Confederacio Sindical de Treballadors de Catalunya,,3,0.0008
+495,690766,Federacio de Sindicats Independents de la Societat Municipal d'Aparcaments I Serveis,,3,0.0008
+496,690883,Asociacion Sindical de Empleados Municipales Independientes de Tarragona,,3,0.0008
+497,691000,Facultatius Associats del l¿Hospital General de Catalunya,,3,0.0008
+498,691025,Som Intersinidcal de Catalunya- Sinidcat Republicà Català,,3,0.0008
+499,691029,Sindicat de Treballadors del Penedès,,3,0.0008
+500,700672,Sindicato Profesional de Trabajadores de la Diputacion de Alicante,,3,0.0008
+501,700799,Asociacion Sindical de Gestion Integral de Conflictos,,3,0.0008
+502,700822,Asociación Independiente de Trabajadores Técnicos y Administrativos,,3,0.0008
+503,710173,Sindicato Autonómico de Colectivos Independiente,,3,0.0008
+504,730385,Asociación de Cuerpos Superiores de Letrados y Auditores del Tribunal de Cuentas,,3,0.0008
+505,730399,Sindicato de Técnicos de Metro de Madrid,,3,0.0008
+506,730420,"Plataforma Sindical Independiente Avanza Interurbanos, s.l.",,3,0.0008
+507,730436,Defensa Vigilante Madrid,,3,0.0008
+508,740220,Alternativa Sindical Murcia,,3,0.0008
+509,750100,Asociación de Personal Docente e Investigador Contratado de la Universidad Pública de Navarra,,3,0.0008
+510,760147,Aldundiko Labgileen Bazkuna- Asociacion de Trabajadores de la Diputacion,,3,0.0008
+511,760149,Colectivo Independiente de Metro de Bilbao,,3,0.0008
+512,760172,"Aurrera, Antolaketa Sindikal Independientea",,3,0.0008
+513,780031,Sindicato Independiente de Melilla,,3,0.0008
+514,820659,Sindicato de Técnicas y Técnicos Audiovisuales y Cinematográficos del Estado Español (Antes: Técnicos Audiovisuales Cinematográficos del Estado Español (TACE)),,3,0.0008
+515,821389,Asociacion Española de Profesionales de la Gestion Aeroportuaria y de la Navegacion Aerea,,3,0.0008
+516,821414,Asociacion de Funcionarios de Cuerpos Superiores al Servicio del Tribunal de Cuentas,,3,0.0008
+517,821510,Asociacion Sindical Alternativa Profesional Sindicato Independiente,,3,0.0008
+518,821694,Sindicato Profesional Independiente de Correos y Telegrafos,,3,0.0008
+519,821718,***,,3,0.0008
+520,821763,"Asociacion Profesional de Enfermeria de Cuidados Intensivos, Pediátricos y Neonatales",,3,0.0008
+521,821775,***,,3,0.0008
+522,821793,Solidaridad Ferroviaria,,3,0.0008
+523,821798,Asociacion Profesional de Personal con Licencia de Operación de Centrales Nucleares,,3,0.0008
+524,821891,Unidos por la Enfermería,,3,0.0008
+525,821930,Sindicato de Vigilantes y Servicios Estatal (Antes: Sindicato de vigilantes y servicios de la Comunidad Valenciana),,3,0.0008
+526,821933,Asociación de Cuadros y Profesionales (Antes: Asocicación de Cuadros y Profesionales de EDP),,3,0.0008
+527,821968,Sindicato Independiente Nuclear,,3,0.0008
+528,821972,Aviación Actúa Contra el Fraude Sindicato Independiente,,3,0.0008
+529,821976,Federación de Profesionales de la Seguridad Pública de Cataluña,,3,0.0008
+530,821990,Asociación Sindical de Funcionarios Públicos Manos Limpias España,,3,0.0008
+531,822002,Sindicato Independiente Aeroportuario de Seguridad,,3,0.0008
+532,822014,Sindicato Nacional de Trabajadores Temporales y Fijos de la Administración Pública PIR,,3,0.0008
+533,822018,Sindicato Nacional Profesional de Jefes y Mandos de Policia Local,,3,0.0008
+534,822024,Candidatura Independiente de T.C.P.,,3,0.0008
+535,822054,Sindicato Independiente de Profesionales de la Internacionalización,,3,0.0008
+536,822058,Confederación Sindical del Trabajo,,3,0.0008
+537,822059,Sindicato Independiente,,3,0.0008
+538,822063,Sindicato de Trabajadores de Mutuas,,3,0.0008
+539,28,Confederación Nacional del Trabajo,CNT,2,0.0006
+540,38,Federacion de Asociaciones de Radio y Television,,2,0.0006
+541,610631,Federacion de Sindicatos Independientes de Enseñanza de Andalucia,,2,0.0006
+542,610698,Sindicato de la Policía Local de Cádiz,,2,0.0006
+543,610789,Sindicato Autónomo Andaluz,,2,0.0006
+544,610803,Unión de Policía Local de el Ejido,,2,0.0006
+545,610847,Unión Sindical Campo de Gibraltar,,2,0.0006
+546,630203,Sindicato Independiente Teletech- Asturias,,2,0.0006
+547,630223,Sindicato Independiente de Trabajadores de Recogida Selectiva de Asturias,,2,0.0006
+548,650384,Asociación Sindical Movimiento Independiente Obrero,,2,0.0006
+549,680221,Asociacion Sindical de Empleados Tecnicos Administrativos y Subalternos de Ve.Vicasa s.a. de Burgos,,2,0.0006
+550,680401,"Sindicato Libre de Correos, Telecomunicacion y Caja Postal de Ahorros de Leon",,2,0.0006
+551,680434,Sindicato de Trabajadores Independientes de Leon,,2,0.0006
+552,680457,Sindicato Profesional de Bomberos de Palencia,,2,0.0006
+553,680472,Sindicato Profesional de Bomberos de Zamora,,2,0.0006
+554,680475,Sindicato de Bomberos de Valladolid,,2,0.0006
+555,690543,Sindicato Independiente,,2,0.0006
+556,690712,Associacio Independent de Professionals de la Sanitat,,2,0.0006
+557,690958,Policias Locales Unidos para el Sindicalismo,,2,0.0006
+558,690970,Unió Sindical Independent de Treballadores de l¿Administración de Sanitat de Catalunya,,2,0.0006
+559,690976,Plataforma Sindical Independent Lliutem,,2,0.0006
+560,690983,Sindicato Grupo Independiente Sociosanitario,,2,0.0006
+561,690989,Associació Professional de Facultatius Centre Medic Teknon,,2,0.0006
+562,691012,Colectivo de Trabajadores Independientes,,2,0.0006
+563,691028,Asociacion Sindical de Trabajadores de Bundy,,2,0.0006
+564,700808,Forum Independiente de Funcionarios de Algemesi,,2,0.0006
+565,700817,Coordinadora Castellonense de los Trabajadores de los Puertos,,2,0.0006
+566,730209,Sindicato Independiente de Trabajadores de Informacion,,2,0.0006
+567,730342,Sindicato de Transporte y la Comunicacion de Solidaridad Obrera de Madrid,,2,0.0006
+568,730421,Acción Sindical de Unión de Trabajadores,,2,0.0006
+569,730426,"Plataforma Sindical Independiente Nexcon, s.l.",,2,0.0006
+570,750004,Agrupacion de Trabajadores Independientes de Super-Ser,,2,0.0006
+571,750076,Auzotegi,,2,0.0006
+572,750079,Agrupacion de Trabajadores de Transporte Urbano,,2,0.0006
+573,750086,Agrupacion de Trabajadores de Inepsa,,2,0.0006
+574,760034,CGDT,,2,0.0006
+575,760163,Asociación Sindical de Asistencia Domiciliari,,2,0.0006
+576,760165,Sindicato Independiente de Policias Locales Ayuntamiento Vitoria,,2,0.0006
+577,820629,Sindicato Libre del Taxi,,2,0.0006
+578,821244,Agrupacion de Trabajadores de Prisiones,,2,0.0006
+579,821256,"Sindicato Independiente de Trabajadores de Seguridad, Proteccion y Vigilancia, s.a.",,2,0.0006
+580,821273,Sindicato Profesional de Policia Local,,2,0.0006
+581,821274,Sindicato Unificado de Policia Local,,2,0.0006
+582,821301,Union Sindical de Trabajadores de la Administracion de Justicia,,2,0.0006
+583,821472,Federacion Sindical de Funcionarios del SENPA y MAPA,,2,0.0006
+584,821604,Grupo de Trabajadores del Parque Movil,,2,0.0006
+585,821668,Sind.Autonomo Solidaridad,,2,0.0006
+586,821826,Sindicato de Trabajadores de Handling y Aeropuertos (Antes: Sindicato de Trabajadores de Handling en Aeropuertos),,2,0.0006
+587,821830,Sindicato de Actividades Maritimas del Estado Español,,2,0.0006
+588,821963,Asociación Sindical Española de Rescatadores de Salvamento Marítimo,,2,0.0006
+589,821974,Unión Sindical de Trabajadores de Seguridad y Servicios,,2,0.0006
+590,822016,Sindicato Estatal sin Nosotros No Late la Enfermería,,2,0.0006
+591,822019,Sindicato Frente Portuario,,2,0.0006
+592,822049,Hacemos Futuro Sindical,,2,0.0006
+593,22,Confederacion del Trabajo Comunitario,,1,0.0003
+594,24,Confederacion Democratica de Trabajadores,,1,0.0003
+595,26,Confederacion General de Cuadros,,1,0.0003
+596,610687,***,,1,0.0003
+597,610761,Sindicatos Independiente del Ayuntameinto de Linares,,1,0.0003
+598,610786,Asociación de Trabajadores de Limpieza de Granada,,1,0.0003
+599,610823,Sindicato Independiente de los Trabajadores del Excmo. Ayuntamiento de Sanlúcar de Barrameda,,1,0.0003
+600,610826,Sindicato de Trabajadores de Seguridad de Andalucia,,1,0.0003
+601,620195,Grupo de Trabajadores Independientes,,1,0.0003
+602,620217,Sindicato Autonomo Solidaridad Aragón,,1,0.0003
+603,630183,Union de Sindicatos Independientes del Principado de Asturias,,1,0.0003
+604,630218,Asociación Asturiana de Farmacéuticos de Oficina de Farmacia No Empresarios,,1,0.0003
+605,640154,Sindicato Independiente del Transporte Discrecional y Turístico de Baleares,,1,0.0003
+606,650009,Confederación Canaria de Trabajadores,,1,0.0003
+607,650335,"Sindicato de Auxiliares de Enfermeria, Celadores y Personal de Oficio de Santa Cruz de Tenerife",,1,0.0003
+608,650360,Confederación de Sindicatos Independientes de Canarias,,1,0.0003
+609,670103,Sindicato Independiente de Trabajadores,,1,0.0003
+610,670222,Asociación de Funcionarios del Ayuntamiento de Ciudad Real,,1,0.0003
+611,680447,Asociacion Profesional de Personal con Licencia de Operación de la Central Nuclearde STA.Mª.de Garoña,,1,0.0003
+612,680455,Sindicato de Trabajadores y Trabajadoras de la Administracion de Castilla-León,,1,0.0003
+613,690175,***,,1,0.0003
+614,690395,Agrupacion Independiente de Unidad Hermetica,,1,0.0003
+615,690400,"Associacio Sindical d Auxiliars, Tecnics I Empleats de Farmacia de Barcelona I Provincia",,1,0.0003
+616,690829,Grupo Independiente de Funcionarios,,1,0.0003
+617,690951,"Asociacion Comandaments, Administrativos y Tecnicos y Transporte de Barcelona",,1,0.0003
+618,690968,Agrupacio d¿Electors Funcionaris,,1,0.0003
+619,690986,Federación de Trabajadores de Farmacia de Cataluña,,1,0.0003
+620,691006,Sindicat Ferroviari de Catalunya,,1,0.0003
+621,691007,Confederació Nacional del Treball Girona,,1,0.0003
+622,691014,Alternativa Sindical Independiente de Huayi,,1,0.0003
+623,691024,Associación Sindical Independiente de Policia,,1,0.0003
+624,700073,Asociacion de Trabajadores Independientes de Canals,,1,0.0003
+625,700579,Unidad del Sindicalismo Independiente de la Comunidad Valenciana,,1,0.0003
+626,700720,Asociacion Profesional de Personal con Licencias de Operacion de la Central Nuclear de Cofrentes,,1,0.0003
+627,700825,Treballant Units-Treballem per Tots,,1,0.0003
+628,710175,Sindicato de Comisiones de Base de Extremadura,,1,0.0003
+629,710187,Sindicato 25 de Marzo,,1,0.0003
+630,730397,Asociación Sindical de Trabajadores del Ayuntamiento de Valdemoro,,1,0.0003
+631,730425,Sindicato de Trabajadores Unidos de Canal de Isabel Ii,,1,0.0003
+632,730433,Sindicato de Porteros Conserjes y Vigilantes de Garaje en Comunidades de Propietarios de la Comunidad de Madrid,,1,0.0003
+633,740158,Asociacion de Cuadros Directivos de la Autoridad Portuaria de Cartagena,,1,0.0003
+634,760148,Sindicato Vasco de Policia,,1,0.0003
+635,760153,Asociacion de Trabajadores de Vicrila,,1,0.0003
+636,760175,Plataforma Independiente,,1,0.0003
+637,820015,Alianza del Trabajo Nacional Sindicalista,,1,0.0003
+638,820050,Asociacion de Cuadros de las Empresas Saint Gobain Pont a Mousson,,1,0.0003
+639,820447,Confederacion General de Trabajadores,,1,0.0003
+640,820541,Fuerza Nacional del Trabajo,,1,0.0003
+641,820816,Asociacion Nacional Profesional de Personal Sanitario al Servicio de las Instituciones Sanitarias de la Seguridad Social,,1,0.0003
+642,821043,Convergencia Electoral Sindical Medico Sanitaria de Ayudantes Tecnicos y Servicios de Enfermeria,,1,0.0003
+643,821206,Sindicato Profesional de Sanidad,,1,0.0003
+644,821270,Union de Tecnicos y Cuadros del Ente Publico de Radiotelevision Española y Sus Sociedades,,1,0.0003
+645,821458,Asociacion Sindical de Secretarios de la Administracion de Justicia,,1,0.0003
+646,821626,Sindicato Independiente de Bomberos,,1,0.0003
+647,821769,***,,1,0.0003
+648,821770,Asociacion Sindical Independiente del Credito Cooperativo,,1,0.0003
+649,821771,Sindicato Independiente de Trabajadores de Repsol YPF Refino y Marketing,,1,0.0003
+650,821772,Sindicato de Empleados de Caixa de Tarragona,,1,0.0003
+651,821792,Sindicato de Bomberos de Aeropuertos,,1,0.0003
+652,821837,Colectivo Obrero Popular,,1,0.0003
+653,821918,Sindicato Trabajadores Orange España Servicios de Telemarketing,,1,0.0003
+654,821961,Somos Trabajadores,,1,0.0003
+655,821985,Sindicato Independiente del Servicio a Pasajeros con Movilidad Reducida,,1,0.0003
+656,822003,Sindicato Independiente Maxam,,1,0.0003
+657,822055,Sindicato Independiente de Celadores y Personal de Gestión y Servicios,,1,0.0003

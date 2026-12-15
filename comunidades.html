@@ -10,7 +10,7 @@
 <body>
 <nav class="indice">
   <a href="#irpf">1 IRPF</a><a href="#ccoo">2 CCOO</a><a href="#ccoo-evol">3 CCOO frente al empleo</a>
-  <a href="#peso">4 Peso de CCOO</a><a href="#varios">5 Catalunya, Galicia, Euskadi</a><a href="#catalunya">6 Catalunya por sindicato</a><a href="#tabla">7 Tabla</a><a class="destacado" href="#lectura">Lectura</a>
+  <a href="#peso">4 Peso de CCOO</a><a href="#varios">5 Catalunya, Galicia, Euskadi</a><a href="#catalunya">6 Catalunya por sindicato</a><a href="#delegados">7 Delegados</a><a href="#tabla">8 Tabla</a><a class="destacado" href="#lectura">Lectura</a>
 </nav>
 <main>
 <p class="cabecera">Afiliación sindical en España · Comunidades autónomas</p>
@@ -74,8 +74,21 @@
 </ul>
 </section>
 
+<section id="delegados">
+<h2><span class="num">7</span>Delegados por comunidad (2026)</h2>
+<p class="entradilla">Reparto de los delegados de cada comunidad entre los principales sindicatos, según la Dirección General de Trabajo (30 de septiembre de 2026, publicado por El País). «Otros» incluye a CGT, CIG, LAB y el resto de sindicatos, para los que no se dan datos por comunidad.</p>
+<div class="leyenda" id="ley-del"></div>
+<div id="g-del" class="apiladas"></div>
+<h3>Cruce con la afiliación</h3>
+<p>CCOO es el único sindicato con afiliación por comunidad. Si en cada comunidad los demás tuvieran los mismos afiliados por delegado que CCOO, su afiliación sería la de CCOO multiplicada por su relación de delegados con CCOO. Es una <b>estimación propia</b>; la prueba de que funciona está en la segunda tabla.</p>
+<div class="tabla-scroll"><table class="datos ordenable" id="t-del"><thead><tr><th class="izq">Comunidad</th><th>CCOO afiliados (real)</th><th>% delegados CCOO</th><th>% delegados UGT</th><th>UGT / CCOO</th><th>UGT estimada</th><th>CSIF estimada</th><th>USO estimada</th><th>ELA estimada</th><th>Otros estimados</th></tr></thead><tbody></tbody></table></div>
+<p class="titulo-graf">¿Acierta? Estimación por delegados frente a cifras reales</p>
+<div class="tabla-scroll"><table class="datos" id="t-prueba"><thead><tr><th class="izq">Qué</th><th>Estimado por delegados</th><th class="izq">Cifra declarada</th><th>Diferencia</th></tr></thead><tbody></tbody></table></div>
+<ul class="claves" id="l-del"></ul>
+</section>
+
 <section id="tabla">
-<h2><span class="num">7</span>Tabla completa</h2>
+<h2><span class="num">8</span>Tabla completa</h2>
 <div class="tabla-scroll"><table class="datos ordenable" id="t-ccaa"><thead><tr><th class="izq">Comunidad</th><th>Asalariados 2025</th><th>CCOO 2025</th><th>CCOO / asal.</th><th>CCOO 21-25</th><th>Asal. 21-25</th><th>IRPF 2024</th><th>IRPF / asal.</th><th>CCOO / IRPF</th><th>Delegados</th><th class="izq">Otros datos</th></tr></thead><tbody></tbody></table></div>
 <p class="nota">Delegados: total de la comunidad según la fuente disponible (Ministerio vía prensa, Xunta, Comunidad de Madrid, CCOO Andalucía); periodos distintos, no sumar. Pulsa en una cabecera para ordenar.</p>
 </section>
@@ -132,6 +145,30 @@
     <td data-v="${r.irpf_2024 ?? -1}">${r.irpf_2024 ? n(r.irpf_2024) : "foral"}</td><td data-v="${r.irpf_sobre_asal ?? -1}">${C.pct(r.irpf_sobre_asal)}</td>
     <td data-v="${r.ccoo_sobre_irpf ?? -1}">${r.ccoo_sobre_irpf ? n(r.ccoo_sobre_irpf, 0) : "—"}</td><td data-v="${r.delegados ?? -1}">${n(r.delegados)}</td><td class="izq peq">${r.otros}</td></tr>`).join("");
   C.ordenable(document.getElementById("t-ccaa"));
+
+  // 7. delegados por comunidad
+  const DL = D.delegados;
+  const SC = [["ccoo", "CCOO", "#2a78d6"], ["ugt", "UGT", "#e0703a"], ["csif", "CSIF", "#3a9e6e"], ["uso", "USO", "#8e5cc4"],
+    ["fetico", "Fetico", "#d4a72c"], ["ela", "ELA", "#2bb0b5"], ["otros", "Otros", "#b9b7b0"]];
+  document.getElementById("ley-del").innerHTML = SC.map(([, t, c]) => `<span><i style="background:${c}"></i>${t}</span>`).join("");
+  const filasD = [...DL.ccaa].sort((a, b) => b.pct_ccoo + b.pct_ugt - a.pct_ccoo - a.pct_ugt);
+  document.getElementById("g-del").innerHTML = filasD.map((r) => `<div class="fila-ap"><span class="etq-ap">${r.nombre}</span><div class="apilada">` +
+    SC.map(([k, t, c]) => r["pct_" + k] > 0 ? `<div style="width:${r["pct_" + k]}%;background:${c}" title="${r.nombre} · ${t}: ${C.n(r["pct_" + k], 1)} %">${r["pct_" + k] >= 7 ? C.n(r["pct_" + k], 0) : ""}</div>` : "").join("") + `</div></div>`).join("");
+  document.querySelector("#t-del tbody").innerHTML = DL.ccaa.map((r) => `<tr><td>${r.nombre}</td><td data-v="${r.ccoo_afiliados}">${n(r.ccoo_afiliados)}</td>
+    <td data-v="${r.pct_ccoo}">${C.pct(r.pct_ccoo)}</td><td data-v="${r.pct_ugt}">${C.pct(r.pct_ugt)}</td><td data-v="${r.ugt_sobre_ccoo}">${n(r.ugt_sobre_ccoo, 2)}</td>
+    <td data-v="${r.prop_ugt}">${n(r.prop_ugt)}</td><td data-v="${r.prop_csif}">${n(r.prop_csif)}</td><td data-v="${r.prop_uso}">${n(r.prop_uso)}</td>
+    <td data-v="${r.prop_ela}">${r.prop_ela ? n(r.prop_ela) : "—"}</td><td data-v="${r.prop_otros}">${n(r.prop_otros)}</td></tr>`).join("") +
+    `<tr class="total"><td>Suma</td><td>${n(DL.ccaa.reduce((s, r) => s + r.ccoo_afiliados, 0))}</td><td></td><td></td><td>${n(DL.ugt_ccoo_nac, 2)}</td><td>${n(DL.prop_tot.ugt)}</td><td>${n(DL.prop_tot.csif)}</td><td>${n(DL.prop_tot.uso)}</td><td>${n(DL.prop_tot.ela)}</td><td></td></tr>`;
+  C.ordenable(document.getElementById("t-del"));
+  document.querySelector("#t-prueba tbody").innerHTML = DL.pruebas.map((t) => `<tr><td class="izq">${t.que}</td><td>${n(t.modelo)}</td><td class="izq">${t.real}</td><td>${C.signo(t.error_pct, 0)}</td></tr>`).join("");
+  const P = Object.fromEntries(DL.pruebas.map((t) => [t.que, t]));
+  const PC = Object.fromEntries(DL.ccaa.map((r) => [r.codigo, r]));
+  document.getElementById("l-del").innerHTML = `
+    <li><b>Para UGT, funciona.</b> Sumando comunidades salen unos ${n(Math.round(DL.prop_tot.ugt / 1000) * 1000)} afiliados, entre los 850.000 al corriente y los 985.730 que declara. Por comunidad se pasa un 12-18 % donde hay cifra real (Catalunya, La Rioja, País Valencià): en esas comunidades UGT tiene algo menos de afiliados por delegado que CCOO.</li>
+    <li><b>ELA</b>: ${n(P["ELA (Euskadi y Navarra)"].modelo)} estimados frente a 104.159 reales (${C.signo(P["ELA (Euskadi y Navarra)"].error_pct, 0)}).</li>
+    <li><b>USO y Fetico</b> se quedan cortos en Catalunya (${C.signo(P["USOC Catalunya"].error_pct, 0)} y ${C.signo(P["Fetico Catalunya"].error_pct, 0)}): tienen más afiliados por delegado que CCOO, igual que en el conjunto de España.</li>
+    <li><b>CSIF</b>: por delegados tendría unos ${n(Math.round(DL.prop_tot.csif / 1000) * 1000)} afiliados, menos de la mitad de los 250.000 que declara. Es la mayor discrepancia entre las grandes cifras. O su cifra está inflada, o su representación (sobre todo funcionarios) está peor recogida en el cómputo.</li>
+    <li><b>CCOO domina en ${DL.ccaa.filter((r) => r.pct_ccoo > Math.max(r.pct_ugt, r.pct_ela, r.pct_otros)).length} territorios</b>; UGT en Baleares, Aragón, La Rioja, Extremadura y Ceuta y Melilla. Los «otros» llegan al ${C.n(PC["12"].pct_otros, 0)} % en Galicia y al ${C.n(PC["05"].pct_otros, 0)} % en Canarias (Intersindical Canaria, FSAC). En Euskadi, ELA tiene el ${C.n(PC["16"].pct_ela, 0)} % y CCOO y UGT juntas, el ${C.n(PC["16"].pct_ccoo + PC["16"].pct_ugt, 0)} %.</li>`;
 })();
 </script>
 </body>

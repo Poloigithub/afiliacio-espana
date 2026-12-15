@@ -143,9 +143,6 @@
     const max = o.max ?? Math.max(...items.map((d) => d.v)) * 1.05;
     const X = (v) => m.l + (v / max) * (W - m.l - m.r);
     const f = o.fmt || ((v) => num(v, 1));
-    if (o.ref != null) {
-      el("line", { x1: X(o.ref), x2: X(o.ref), y1: 0, y2: H, class: "eje", "stroke-dasharray": "4 3" }, svg);
-    }
     items.forEach((d, i) => {
       const y = m.t + i * fila;
       ajustar(texto(svg, m.l - 8, y + fila / 2 + 4, d.etq, { "text-anchor": "end" }), m.l - 10);
@@ -159,6 +156,9 @@
       hit.addEventListener("touchstart", h, { passive: true });
       hit.addEventListener("mouseleave", ocultar);
     });
+    if (o.ref != null) {  // encima de las barras
+      el("line", { x1: X(o.ref), x2: X(o.ref), y1: 0, y2: H, stroke: css("--texto-2"), "stroke-width": 1.5, "stroke-dasharray": "4 3", "pointer-events": "none" }, svg);
+    }
   }
 
   /* ---------------------------------------------------------- columnas verticales */
