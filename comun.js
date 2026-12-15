@@ -49,3 +49,19 @@
   }
   window.C = C;
 })();
+
+// Al entrar con un ancla (#seccion), volver a situarla cuando ya están pintadas las tablas y los gráficos:
+// el contenido que se genera después la desplaza y el navegador se queda en otro sitio.
+window.addEventListener("load", () => {
+  const id = decodeURIComponent(location.hash.slice(1));
+  const t = id && document.getElementById(id);
+  if (t && !/^c\d+$/.test(id)) setTimeout(() => t.scrollIntoView({ behavior: "instant" }), 60);
+});
+
+// El menú de secciones se pega justo debajo del de páginas, mida lo que mida este (fuentes, zoom, móvil).
+function pegarMenus() {
+  const p = document.querySelector("nav.paginas"), i = document.querySelector("nav.indice");
+  if (p && i) i.style.top = p.getBoundingClientRect().height + "px";
+}
+window.addEventListener("load", pegarMenus);
+window.addEventListener("resize", pegarMenus);

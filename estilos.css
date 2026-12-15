@@ -12,12 +12,15 @@
   --serie-3: #1baf7a;
   --serie-4: #6a4ce2;
   --serie-5: #d99400;
+  --serie-6: #0f8fa3;
+  --serie-7: #c2417a;
+  --serie-8: #7a7873;
   --sin-dato: #d9d7d0;
   --seq-1: #cce3fd; --seq-2: #9dc8f7; --seq-3: #6aabf1; --seq-4: #338ced;
   --seq-5: #2370cd; --seq-6: #1757ac; --seq-7: #0e3d7e;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
 body {
   margin: 0; background: var(--fondo); color: var(--texto);
   font: 17px/1.6 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -61,8 +64,9 @@ a { color: var(--acento); }
 .botones button[aria-pressed="true"] { background: var(--acento); color: #fff; border-color: var(--acento); }
 .cifras { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 18px 0; }
 .cifra { background: var(--fondo-2); border-radius: 8px; padding: 12px 14px; }
-.cifra b { display: block; font-size: 28px; line-height: 1.15; letter-spacing: -0.01em; }
-.cifra span { font-size: 13px; color: var(--texto-2); }
+.cifra b { display: block; font-size: 25px; line-height: 1.15; letter-spacing: -0.01em; white-space: nowrap; }
+.cifra > span { display: block; margin-top: 4px; font-size: 13px; line-height: 1.4; color: var(--texto-2); }
+.cifra b span { font: inherit; color: inherit; }
 .dos { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; }
 @media (max-width: 680px) { .dos { grid-template-columns: 1fr; } body { font-size: 16px; } }
 table.datos { width: 100%; border-collapse: collapse; font-size: 14px; margin: 10px 0; }
@@ -159,3 +163,27 @@ footer a, .autor-caja a { color: var(--acento); }
 .fila-ap .apilada div { font-size: 11.5px; }
 @media (max-width: 560px) { .fila-ap { grid-template-columns: 96px 1fr; } }
 tr.total td { font-weight: 600; border-top: 2px solid var(--linea); }
+table.datos td.nw { white-space: nowrap; }
+
+/* cifras de las tablas en una sola línea (el texto va en la primera columna o en .izq) */
+table.datos td:not(:first-child):not(.izq) { white-space: nowrap; }
+table.datos td .desglose { white-space: normal; }
+
+/* tablas con muchas columnas: salen de la columna de texto en pantallas anchas */
+@media (min-width: 900px) {
+  .tabla-scroll.ancha { width: min(1060px, calc(100vw - 48px)); position: relative; left: 50%; transform: translateX(-50%); }
+}
+.tabla-scroll.ancha table.datos { font-size: 13.5px; }
+
+/* móvil: menús en una sola línea con desplazamiento lateral (si se partían en varias líneas,
+   el segundo menú quedaba tapado por el primero) y tablas anchas con desplazamiento en vez de columnas estrujadas */
+@media (max-width: 680px) {
+  nav.paginas, nav.indice { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  nav.paginas::-webkit-scrollbar, nav.indice::-webkit-scrollbar { display: none; }
+  nav.paginas { padding: 10px 14px; }
+  nav.indice { padding: 7px 14px; }
+  .tabla-scroll > table.datos:has(th:nth-child(4)) { min-width: 620px; }
+  .tabla-scroll > table.datos td:first-child { min-width: 150px; }
+  .tabla-scroll > table#t-cifras { min-width: 1020px; }
+  main { padding-left: 16px; padding-right: 16px; }
+}

@@ -124,12 +124,12 @@
   const bl = D.bloques.slice().sort((a, b) => (b.minimo + b.maximo) - (a.minimo + a.maximo));
   G.registrar(() => G.barras("g-bloques", bl.map((b) => ({ etq: b.bloque.replace(/ \(.*\)$/, ""), v: (b.minimo + b.maximo) / 2, color: C.colorNivel(b.nivel),
     tip: `<b>${b.bloque}</b><br>${b.minimo === b.maximo ? n(b.minimo) : n(b.minimo) + " – " + n(b.maximo)}<br>Nivel ${b.nivel}${b.puntos ? " (" + b.puntos + " puntos)" : ""}<br>${b.fuente}` })),
-    { fmt: (v) => n(v), margen: 230 }));
+    { fmt: (v) => n(v), margen: 230, fila: 36, letra: 14.5 }));
   document.querySelector("#t-bloques tbody").innerHTML = bl.map((b) => `<tr>
     <td>${b.bloque}${b.comentario ? `<br><span class="peq nota">${b.comentario}</span>` : ""}</td>
-    <td>${b.minimo === b.maximo ? n(b.minimo) : n(b.minimo) + "–" + n(b.maximo)}</td>
+    <td class="nw">${b.minimo === b.maximo ? n(b.minimo) : n(b.minimo) + "–" + n(b.maximo)}</td>
     <td>${C.badge(b.nivel)}</td><td class="izq peq">${b.id ? `<a href="fuentes.html#c${b.id}">${b.fuente}</a>` : b.fuente} · ${b.fecha}${b.cifra && b.cifra !== b.minimo && b.cifra !== b.maximo ? `<br>cifra de la fuente: ${n(b.cifra)}` : ""}</td></tr>`).join("") +
-    `<tr><td><b>Total</b></td><td><b>${n(K.total_estimado[0])}–${n(K.total_estimado[1])}</b></td><td></td><td></td></tr>`;
+    `<tr><td><b>Total</b></td><td class="nw"><b>${n(K.total_estimado[0])}–${n(K.total_estimado[1])}</b></td><td></td><td></td></tr>`;
 
   // 3. apilada por nivel
   const tot = (K.total_estimado[0] + K.total_estimado[1]) / 2;

@@ -101,13 +101,14 @@
   }));
   pinta();
   C.ordenable(document.getElementById("t-cifras"));
-  if (location.hash.startsWith("#c")) { const r = document.querySelector(location.hash); if (r) { r.style.background = "#fff6d6"; r.scrollIntoView({ block: "center" }); } }
+  if (/^#c\d+$/.test(location.hash)) { const r = document.querySelector(location.hash); if (r) { r.style.background = "#fff6d6"; r.scrollIntoView({ block: "center" }); } }
 
   const cuenta = {}; D.cifras.forEach((c) => (cuenta[c.nivel] = (cuenta[c.nivel] || 0) + 1));
   G.registrar(() => G.columnas("g-niveles", ["A", "B", "C", "D", "E"].map((k) => ({ etq: k, v: cuenta[k] || 0 })), { fmt: (v) => n(v), alto: 220 }));
   const og = {}; D.cifras.forEach((c) => { (og[c.origen] = og[c.origen] || []).push(c.puntos); });
-  G.registrar(() => G.barras("g-origen", Object.entries(og).map(([k, v]) => ({ etq: E.etiquetas.origen[k].replace(/ \(.*\)/, ""), v: v.reduce((a, b) => a + b, 0) / v.length,
-    tip: `<b>${E.etiquetas.origen[k]}</b><br>${v.length} cifras · media ${n(v.reduce((a, b) => a + b, 0) / v.length, 0)} puntos` })).sort((a, b) => b.v - a.v), { fmt: (v) => n(v, 0), margen: 170 }));
+  const CORTA = { OF: "Oficial", DI: "Documento interno", AC: "Académica", EN: "Encuesta", NS: "Nota o web sindical", PR: "Prensa", OT: "Otros", EP: "Estimación propia" };
+  G.registrar(() => G.barras("g-origen", Object.entries(og).map(([k, v]) => ({ etq: CORTA[k] || E.etiquetas.origen[k], v: v.reduce((a, b) => a + b, 0) / v.length,
+    tip: `<b>${E.etiquetas.origen[k]}</b><br>${v.length} cifras · media ${n(v.reduce((a, b) => a + b, 0) / v.length, 0)} puntos` })).sort((a, b) => b.v - a.v), { fmt: (v) => n(v, 0), margen: 140 }));
 
   const TD = document.querySelector("#t-docs tbody");
   TD.innerHTML = D.documentos.map((d) => `<tr><td><a href="${d.url}" target="_blank" rel="noopener">${d.documento}</a></td><td data-v="${d.tipo}">${d.tipo}</td><td class="izq peq">${d.fiabilidad}</td><td>${d.prioritario ? "★" : ""}</td><td class="izq peq">${d.libro === "catalunya" ? "Catalunya" : d.hoja === "Fuentes_CCAA" ? "Comunidades" : "España"}</td></tr>`).join("");

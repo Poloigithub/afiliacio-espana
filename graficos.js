@@ -87,17 +87,21 @@
       el("line", { x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), class: "rejilla" }, svg);
       texto(svg, m.l - 6, Y(t) + 4, fy(t), { "text-anchor": "end" });
     }
-    const paso = xs.length > 8 ? 2 : 1;
+    // años en el eje: los que quepan (unos 42 px cada uno)
+    const paso = Math.max(xs.length > 8 ? 2 : 1, Math.ceil(xs.length / Math.max(1, Math.floor((W - m.l - m.r) / 42))));
     if (o.xticks) o.xticks.forEach((x) => texto(svg, X(x), H - 8, (o.fmtX || String)(x), { "text-anchor": "middle" }));
     else xs.forEach((x, i) => { if ((xs.length - 1 - i) % paso === 0) texto(svg, X(x), H - 8, x, { "text-anchor": "middle" }); });
     const finales = series.map((s) => { const p = s.puntos.filter((q) => q[1] != null); return p.length ? p[p.length - 1][1] : null; });
-    const auto = series.map((s, i) => {
-      if (s.dy != null || series.length !== 2 || finales[0] == null || finales[1] == null) return s.dy || 0;
-      const sep = Math.abs(Y(finales[0]) - Y(finales[1]));
-      if (sep >= 14) return 0;
-      const arriba = finales[i] >= finales[1 - i];
-      return arriba ? -(14 - sep) / 2 - 1 : (14 - sep) / 2 + 1;
-    });
+    // etiquetas finales: se separan para que no se monten (mínimo 13 px entre ellas)
+    const auto = series.map((s) => s.dy || 0);
+    const orden = series.map((s, i) => i).filter((i) => finales[i] != null && series[i].dy == null)
+      .sort((a, b) => Y(finales[a]) - Y(finales[b]));
+    const pos = orden.map((i) => Y(finales[i]));
+    for (let k = 1; k < pos.length; k++) if (pos[k] - pos[k - 1] < 13) pos[k] = pos[k - 1] + 13;
+    const exceso = pos.length ? pos[pos.length - 1] - (H - m.b) : 0;
+    if (exceso > 0) for (let k = pos.length - 1; k >= 0; k--) { pos[k] -= exceso; if (k && pos[k] - pos[k - 1] >= 13) break; }
+    for (let k = pos.length - 2; k >= 0; k--) if (pos[k + 1] - pos[k] < 13) pos[k] = pos[k + 1] - 13;
+    orden.forEach((i, k) => (auto[i] = pos[k] - Y(finales[i])));
     series.forEach((s, i) => {
       const pts = s.puntos.filter((p) => p[1] != null);
       el("path", { d: "M" + pts.map((p) => `${X(p[0])},${Y(p[1])}`).join("L"), fill: "none",
@@ -137,25 +141,32 @@
 
   /* --------------------------------------------------------- barras horizontales */
   function barras(id, items, o = {}) {
-    const W = ancho(id), fila = 24, m = { t: 6, r: 62, b: 6, l: Math.min(o.margen || 190, W * 0.46) };
+    const W = ancho(id), fila = o.fila ? (W < 560 ? Math.min(o.fila, 30) : o.fila) : 24, m = { t: 6, r: o.letra ? 78 : 62, b: 6, l: Math.min(o.margen || 190, W * 0.46) };
+    const letra = o.letra && W < 560 ? Math.min(o.letra, 12.5) : o.letra;  // en móvil, letra normal
+    const st = letra ? { style: `font-size:${letra}px` } : {};
     const H = m.t + m.b + items.length * fila;
     const svg = lienzo(id, W, H);
     const max = o.max ?? Math.max(...items.map((d) => d.v)) * 1.05;
     const X = (v) => m.l + (v / max) * (W - m.l - m.r);
     const f = o.fmt || ((v) => num(v, 1));
+    const etqs = [];
     items.forEach((d, i) => {
       const y = m.t + i * fila;
-      ajustar(texto(svg, m.l - 8, y + fila / 2 + 4, d.etq, { "text-anchor": "end" }), m.l - 10);
+      etqs.push(texto(svg, m.l - 8, y + fila / 2 + 4, d.etq, { "text-anchor": "end", ...st }));
       const w = Math.max(X(d.v) - m.l, 1);
-      el("rect", { x: m.l, y: y + 4, width: w, height: fila - 8, rx: 3,
+      el("rect", { x: m.l, y: y + (fila > 24 ? 6 : 4), width: w, height: fila - (fila > 24 ? 12 : 8), rx: 3,
         fill: d.color || (d.resalta ? color(1) : color(0)) }, svg);
-      texto(svg, m.l + w + 5, y + fila / 2 + 4, f(d.v), { class: "etq-valor" });
+      texto(svg, m.l + w + 6, y + fila / 2 + 4, f(d.v), { class: "etq-valor", ...st });
       const hit = el("rect", { x: 0, y, width: W, height: fila, fill: "transparent" }, svg);
       const h = (ev) => mostrar(ev, d.tip || `<b>${d.etq}</b><br>${f(d.v)}`);
       hit.addEventListener("mousemove", h);
       hit.addEventListener("touchstart", h, { passive: true });
       hit.addEventListener("mouseleave", ocultar);
     });
+    // si alguna etiqueta no cabe, todas pasan al mismo tamaño menor (y la que siga sin caber se corta)
+    const lim = m.l - 10;
+    if (etqs.some((t) => t.getComputedTextLength() > lim)) etqs.forEach((t) => { t.style.fontSize = "10.5px"; });
+    etqs.forEach((t) => ajustar(t, lim));
     if (o.ref != null) {  // encima de las barras
       el("line", { x1: X(o.ref), x2: X(o.ref), y1: 0, y2: H, stroke: css("--texto-2"), "stroke-width": 1.5, "stroke-dasharray": "4 3", "pointer-events": "none" }, svg);
     }
