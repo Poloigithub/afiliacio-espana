@@ -44,6 +44,7 @@
     a.className = "autor";
     a.innerHTML = `Elaborado por <b>@poloi</b> (<a href="https://x.com/polo__i">X / Twitter</a> · ` +
       `<a href="https://bsky.app/profile/poloi.eurosky.social">Bluesky</a> · <a href="https://poloi.substack.com/">Substack</a>) · ` +
+      `<a href="index.html#aportar">Aportar datos</a> · <a href="cambios.html">Cambios</a> · ` +
       `<a href="https://github.com/Poloigithub/afiliacio-espana">código de la web</a>`;
     pie.prepend(a);
   }

@@ -153,6 +153,13 @@ code { font-size: 13.5px; background: var(--fondo-2); padding: 1px 4px; border-r
 /* autoría */
 footer .autor { margin-bottom: 6px; }
 footer a, .autor-caja a { color: var(--acento); }
+.aportar { margin-top: 36px; padding: 16px 18px 6px; background: var(--fondo-2); border-radius: 8px; }
+.aportar h2 { margin-top: 0; }
+.aportar-enlace { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
+.boton { display: inline-block; padding: 8px 14px; border-radius: 6px; background: var(--acento); color: #fff; font-weight: 600; text-decoration: none; }
+.boton:hover { filter: brightness(1.08); }
+.boton[hidden] { display: none; }
+.cambios h3 { margin-top: 28px; }
 .autor-caja { margin: 36px 0 0; padding: 14px 16px; border: 1px solid var(--linea); border-left: 4px solid var(--acento); border-radius: 6px; font-size: 15px; line-height: 1.5; }
 
 /* barras apiladas por fila (delegados por comunidad) */

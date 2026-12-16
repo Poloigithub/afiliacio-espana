@@ -14,7 +14,7 @@
   <a href="#ocde">4 ¿Cuadra con la OCDE?</a><a href="#tendencia">5 Tendencia</a><a href="#delegados">6 Delegados</a><a class="destacado" href="#conclusiones">Conclusiones</a>
 </nav>
 <main>
-<p class="cabecera">Elaborado por <b>@poloi</b> (<a href="https://x.com/polo__i">X / Twitter</a> · <a href="https://bsky.app/profile/poloi.eurosky.social">Bluesky</a> · <a href="https://poloi.substack.com/">Substack</a>) · usando Claude Opus 5.5 · 12 de diciembre de 2026, actualizado el 15 de diciembre · <a href="https://github.com/Poloigithub/afiliacio-espana">código de la web</a></p>
+<p class="cabecera">Elaborado por <b>@poloi</b> (<a href="https://x.com/polo__i">X / Twitter</a> · <a href="https://bsky.app/profile/poloi.eurosky.social">Bluesky</a> · <a href="https://poloi.substack.com/">Substack</a>) · usando Claude Opus 5.5 · 12 de diciembre de 2026, actualizado el 16 de diciembre (<a href="cambios.html">cambios</a>) · <a href="https://github.com/Poloigithub/afiliacio-espana">código de la web</a></p>
 <h1>¿Cuántas personas están afiliadas a un sindicato en España?</h1>
 <p>No existe un registro oficial de afiliados: casi todas las cifras las dan los propios sindicatos, en congresos, memorias, notas o entrevistas. Esta web reúne <b id="n-cifras">112</b> cifras, les pone una <b>nota de calidad</b> según de dónde salen, qué miden, de qué año son y si cuadran con otras fuentes, y las contrasta con tres medidas independientes: la <b>tasa de afiliación de la OCDE</b>, las <b>declaraciones del IRPF</b> que deducen cuota sindical y los <b>asalariados de la EPA</b>.</p>
 
@@ -63,6 +63,12 @@
 <p>Solo CCOO publica un dato que se pueda comprobar por dentro: su tabla por comunidades suma exactamente el total y coincide con siete cifras autonómicas publicadas por separado. UGT, el segundo sindicato, publica en un informe propio sus afiliados declarados (983.521 en marzo de 2026), pero los que están al corriente solo aparecen en prensa. Sus dos cifras (<span data-k="ugt_decl">985.730</span> declarados y unos <span data-k="ugt_corr">850.000</span> al corriente) repiten la misma distancia que CCOO entre quien paga y quien estuvo afiliado algún mes del año.</p>
 </section>
 
+<section id="aportar" class="aportar">
+<h2>¿Eres de un sindicato y falta tu cifra o está mal?</h2>
+<p>Esta clasificación solo da por buenas las cifras que cualquiera puede comprobar. Si tu sindicato publica su afiliación en una web, una memoria o un acta de congreso, mándame el enlace. Indica la fecha y qué se cuenta: si son personas al corriente de pago o afiliación declarada, y si incluye a jubiladas o paradas. Revisaré la cifra y la puntuaré con los mismos criterios que al resto. Las cifras que se envían en privado sin publicarse se marcan como «comunicado al autor» y no pueden pasar de nivel C.</p>
+<p class="aportar-enlace"><a id="mail-aportar" class="boton" href="#aportar" hidden>Enviar datos por correo</a> <span class="nota" id="mail-texto">Correo: datossindicatos [arroba] gmail.com</span></p>
+</section>
+
 <section id="ocde">
 <h2><span class="num">4</span>¿Cuadra con la OCDE? ¿Cuánta gente faltaría?</h2>
 <p class="entradilla">La OCDE mide la afiliación de los <b>asalariados en activo</b>. Los sindicatos cuentan además a pensionistas, personas en paro y, a veces, a quien estuvo afiliado algún mes del año. Para comparar hay que poner las dos cosas en la misma escala.</p>
@@ -106,7 +112,7 @@
 </ul>
 </section>
 
-<div class="autor-caja"><b>Elaborado por @poloi.</b> Publico análisis como este sobre trabajo y sindicalismo en <a href="https://poloi.substack.com/">Substack</a>; puedes suscribirte para recibirlos. También estoy en <a href="https://x.com/polo__i">X / Twitter</a> y <a href="https://bsky.app/profile/poloi.eurosky.social">Bluesky</a>.</div>
+<div class="autor-caja"><b>Elaborado por @poloi.</b> Publico análisis como este sobre trabajo y sindicalismo en <a href="https://poloi.substack.com/">Substack</a>; puedes suscribirte para recibirlos. También estoy en <a href="https://x.com/polo__i">X / Twitter</a> y <a href="https://bsky.app/profile/poloi.eurosky.social">Bluesky</a>. ¿Tienes una cifra de tu sindicato? <a href="index.html#aportar">Aportar datos</a>.</div>
 
 <footer>Datos: sindicatos (congresos, memorias, notas), prensa, Ministerio de Trabajo, AEAT, INE (EPA), OCDE. Notas de calidad y estimaciones: elaboración propia. Investigación hecha con Claude, diciembre de 2026.</footer>
 </main>
@@ -117,6 +123,14 @@
 (function () {
   const K = D.contraste, n = C.n, M = (v) => C.n(v / 1e6, 2) + " M";
   document.getElementById("n-cifras").textContent = D.cifras.length;
+  (function () {  // correo montado a trozos para que no aparezca entero en el HTML
+    const a = document.getElementById("mail-aportar"), u = ["datos", "sindicatos"].join(""), d = ["gmail", "com"].join(".");
+    const cuerpo = ["Sindicato:", "Ámbito (estatal / autonómico / sectorial / otro):", "Cifra de afiliación:", "Fecha de referencia de la cifra:",
+      "Qué cuenta (al corriente de pago / afiliación declarada / otra):", "¿Incluye jubiladas o paradas?:", "URL oficial donde está publicada:",
+      "Reparto por territorios o federaciones (si existe):", "Comentarios:"].join("\r\n\r\n");
+    a.href = "mailto:" + u + "@" + d + "?subject=" + encodeURIComponent("Cifras de afiliación – [sindicato]") + "&body=" + encodeURIComponent(cuerpo);
+    a.hidden = false;
+  })();
   const NIV = ["A", "B", "C", "D", "E", "Est."];
   document.getElementById("ley-niveles").innerHTML = NIV.map((k) => `<span><i style="background:${C.colorNivel(k)}"></i>${k === "Est." ? "Estimación propia" : "Nivel " + k}</span>`).join("");
 
